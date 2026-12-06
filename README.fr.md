@@ -1,13 +1,10 @@
-> **Ce projet est un développement secondaire (fork) de [minysito/StadiaLink](https://github.com/minysito/StadiaLink).**
-> Nous avons reconstruit l'interface (Material Design 3) sur la base de l'outil WPF original, ajouté le diagnostic de fréquence des rapports, l'installateur de firmware et des schémas de zone morte des sticks, et continuons à distribuer sous GPL-3.0.
-> Les mentions de copyright originales sont conservées ; voir [UPSTREAM-README.md](UPSTREAM-README.md) pour l'attribution complète.
 
 <div align="center">
   <img src="app/assets/readme-logo-toolbox.svg" width="112" height="112" alt="Logo StadiaToolBox">
   <h1>StadiaToolBox</h1>
   <p><strong>Votre Stadia. À votre façon.</strong></p>
   <p>Configuration de la manette Stadia pour Windows 11 x64 · Version 1.0.2</p>
-  <p><a href="https://github.com/minysito/StadiaLink/releases/latest"><strong>⬇ Télécharger</strong></a> · <a href="https://github.com/minysito/StadiaLink/issues">Signaler un problème</a> · <a href="LICENSE">GPL-3.0</a></p>
+  <p><a href="https://github.com/4c304af/StadiaToolBox/releases/latest"><strong>⬇ Télécharger</strong></a> · <a href="https://github.com/4c304af/StadiaToolBox/issues">Signaler un problème</a> · <a href="LICENSE">GPL-3.0</a></p>
   <p>🪟 Windows 11 x64 &nbsp; · &nbsp; 🎮 XInput &nbsp; · &nbsp; 🔗 USB + Bluetooth</p>
   <p><a href="README.md"><img src="app/assets/flag-es.svg" width="24" height="16" alt="ES"> Español</a> &nbsp; | &nbsp; <a href="README.en.md"><img src="app/assets/flag-en.svg" width="24" height="16" alt="EN"> English</a> &nbsp; | &nbsp; <strong><img src="app/assets/flag-fr.svg" width="24" height="16" alt="FR"> Français</strong> &nbsp; | &nbsp; <a href="README.de.md"><img src="app/assets/flag-de.svg" width="24" height="16" alt="DE"> Deutsch</a> &nbsp; | &nbsp; <a href="README.zh.md"><img src="app/assets/flag-zh.svg" width="24" height="16" alt="ZH"> 中文</a></p>
 </div>
@@ -27,7 +24,7 @@
 
 ## 🚀 Installation
 
-Téléchargez `StadiaToolBox.Setup.exe` depuis les [versions publiées](https://github.com/minysito/StadiaLink/releases/latest), lancez-le et autorisez l'installation du pilote avec les droits administrateur. Connectez la manette par USB ou associez-la dans les paramètres Bluetooth de Windows, puis allumez-la. StadiaToolBox détecte la manette disponible.
+Téléchargez `StadiaToolBox.Setup.exe` depuis les [versions publiées](https://github.com/4c304af/StadiaToolBox/releases/latest), lancez-le et autorisez l'installation du pilote avec les droits administrateur. Connectez la manette par USB ou associez-la dans les paramètres Bluetooth de Windows, puis allumez-la. StadiaToolBox détecte la manette disponible.
 
 Le Bluetooth nécessite le firmware Bluetooth de la manette. StadiaToolBox peut l'installer depuis **Réglages → Firmware Bluetooth** avec la méthode officielle de la manette. L'installateur contient ses composants et le code source correspondant et fonctionne hors ligne. Il utilise .NET Framework 4.8 et les composants Windows, sans émulateur de manette ni environnement d'exécution tiers supplémentaire.
 
@@ -120,7 +117,7 @@ Aucune activation du firmware ni utilité supplémentaire n'est nécessaire. `St
 
 ## 💬 Problèmes, contributions et désinstallation
 
-Ouvrez un [ticket](https://github.com/minysito/StadiaLink/issues) en indiquant versions de Windows et de l'application, type de connexion et étapes de reproduction. Le journal d'installation est dans `%LOCALAPPDATA%\StadiaStudio\logs\driver-install.log` ; retirez les données personnelles avant de le partager.
+Ouvrez un [ticket](https://github.com/4c304af/StadiaToolBox/issues) en indiquant versions de Windows et de l'application, type de connexion et étapes de reproduction. Le journal d'installation est dans `%LOCALAPPDATA%\StadiaStudio\logs\driver-install.log` ; retirez les données personnelles avant de le partager.
 
 Les pull requests sont bienvenues. Décrivez vos vérifications et exécutez `tests/run.ps1` si vous modifiez la configuration ou la traduction des entrées. Ne publiez pas de dépendances téléchargées, binaires générés, profils personnels ou recherches sur le firmware.
 

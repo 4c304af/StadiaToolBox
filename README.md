@@ -1,164 +1,79 @@
-> **Este proyecto es un desarrollo secundario (fork) de [minysito/StadiaLink](https://github.com/minysito/StadiaLink).**
-> Reconstruimos la interfaz (Material Design 3) sobre la base de la herramienta WPF original, añadimos diagnóstico de frecuencia de informes, instalador de firmware y esquemas de zona muerta del stick, y seguimos distribuyendo bajo GPL-3.0.
-> Se conservan los avisos de copyright originales; consulta [UPSTREAM-README.md](UPSTREAM-README.md) para el detalle de la atribución.
+# StadiaToolBox
 
-<div align="center">
-  <img src="app/assets/readme-logo-toolbox.svg" width="112" height="112" alt="StadiaToolBox logo">
-  <h1>StadiaToolBox</h1>
-  <p><strong>Tu Stadia. A tu manera.</strong></p>
-  <p>Configuración del mando Stadia para Windows 11 x64 · Versión 1.0.2</p>
-  <p><a href="https://github.com/4c304af/StadiaToolBox/releases/latest"><strong>⬇ Descargar</strong></a> · <a href="https://github.com/4c304af/StadiaToolBox/issues">Comunicar un problema</a> · <a href="LICENSE">GPL-3.0</a></p>
-  <p>🪟 Windows 11 x64 &nbsp; · &nbsp; 🎮 XInput &nbsp; · &nbsp; 🔗 USB + Bluetooth</p>
-  <p><strong><img src="app/assets/flag-es.svg" width="24" height="16" alt="ES"> Español</strong> &nbsp; | &nbsp; <a href="README.en.md"><img src="app/assets/flag-en.svg" width="24" height="16" alt="EN"> English</a> &nbsp; | &nbsp; <a href="README.fr.md"><img src="app/assets/flag-fr.svg" width="24" height="16" alt="FR"> Français</a> &nbsp; | &nbsp; <a href="README.de.md"><img src="app/assets/flag-de.svg" width="24" height="16" alt="DE"> Deutsch</a> &nbsp; | &nbsp; <a href="README.zh.md"><img src="app/assets/flag-zh.svg" width="24" height="16" alt="ZH"> 中文</a></p>
-</div>
+Stadia 手柄的 Windows 配置与固件工具箱（Windows 10/11 x64）。
 
----
+<p align="center">
+  <img src="app/assets/readme-logo-toolbox.svg" width="112" height="112" alt="StadiaToolBox">
+</p>
 
-## 🎮 Funciones
+## 功能
 
-- Conexión USB y Bluetooth con salida compatible con XInput.
-- Asignación de botones, atajos y pulsar para hablar.
-- Ajuste de sticks, zonas muertas, sensibilidad y gatillos.
-- Vibración por motor y prueba continua con parada manual.
-- Perfiles importables y exportables.
-- Actualización guiada del firmware Bluetooth del mando.
-- Batería, avisos, bandeja e inicio con Windows.
-- Español, inglés, francés, alemán y chino simplificado.
+- **手柄配置** — 死区、响应曲线、灵敏度、震动增益、按键映射、语音快捷键
+- **诊断页** — HID 回报率直读（RateProbe），验证 1000 Hz 固件
+- **固件安装器** — SDP + flashloader 流程，支持任意合法 `.bin`
+- **摇杆死区方案** — A 模式（径向死区 + 拉伸补偿），消除中心跳变
+- **中文界面** — 5 语言：简体中文 / English / Français / Deutsch / Español
+- **托盘支持** — 电量显示、可选的最小化到托盘
+- **鸣谢页** — 列出全部参考的开源项目
 
-## 🚀 Instalación
+## 下载
 
-Ejecuta `StadiaToolBox.Setup.exe`. La instalación del controlador requiere permiso de administrador. El instalador incluye sus componentes y funciona sin Internet. Empareja el mando desde los ajustes Bluetooth de Windows o conéctalo por USB.
+[Releases](https://github.com/4c304af/StadiaToolBox/releases/latest) 提供两个版本：
 
-Descarga el instalador desde [Releases](https://github.com/4c304af/StadiaToolBox/releases/latest). Para Bluetooth, el mando debe tener el firmware Bluetooth instalado; StadiaToolBox puede instalarlo desde **Ajustes → Firmware Bluetooth** siguiendo el método oficial. No requiere emuladores de mando ni runtimes adicionales de terceros: utiliza .NET Framework 4.8 y componentes de Windows.
+| 文件 | 说明 |
+|---|---|
+| `StadiaToolBox-portable-*.zip` | **免安装版** — 解压即用，驱动需手动安装 |
+| `StadiaToolBox.Setup.exe` | **安装版** — 自动安装驱动与快捷方式 |
 
-Comprueba la descarga comparando el resultado con `SHA256SUMS.txt` de la misma versión:
+## 快速开始
 
-```powershell
-Get-FileHash .\StadiaToolBox.Setup.exe -Algorithm SHA256
-```
+1. 下载并解压/安装
+2. **首次使用需安装 WinStadia 驱动**
+   - 安装版：自动完成
+   - Portable：右键 `driver\install.ps1` → 使用 PowerShell 运行（管理员）
+3. 连接 Stadia 手柄（USB 或蓝牙）
+4. 启动 `StadiaToolBox.exe`
 
-## 🛠 Compilación
+## 固件
 
-### Herramientas necesarias
+`firmware/` 目录提供：
 
-- Windows 11 x64 y Windows PowerShell 5.1, incluido en Windows.
-- [Git para Windows](https://git-scm.com/downloads/win), o el ZIP del código de GitHub.
-- [Visual Studio 2022 o Build Tools 2022](https://visualstudio.microsoft.com/downloads/), con **Desarrollo para el escritorio con C++**, MSVC x64 y Windows SDK **10.0.26100.0**.
-- .NET Framework **4.8**. Los scripts utilizan el compilador de `%WINDIR%\Microsoft.NET\Framework64\v4.0.30319\csc.exe` y las bibliotecas WPF de Windows. No requieren Node.js ni `dotnet build`.
-- Internet durante la primera compilación del controlador. El script descarga de NuGet `Microsoft.Windows.WDK.x64` **10.0.26100.6584**, utiliza UMDF **2.31** y conserva el WDK en `.build/driver/.wdk`.
+| 文件 | 说明 |
+|---|---|
+| `bruce_pvt_a-r15_stadia.bin` | **推荐** — 径向死区 + 拉伸，跳变消除 |
+| `bruce_pvt_a-r5_stadia.bin` | 小死区（3.9%） |
+| `bruce_pvt_none_stadia.bin` | 原样透传（无死区） |
+| `firmware/patches/*.fwpatch` | 差分补丁（~3 KB，需自备原厂固件） |
 
-### Construcción completa desde cero
+**刷写前提**：设备须已烧写 `FIELD_RETURN` eFuse（HAB 解锁），刷写入 Application A（`0x60040000`）。固件分发声明见 [NOTICE-FIRMWARE.md](NOTICE-FIRMWARE.md)。
 
-Abre Windows PowerShell en una carpeta de trabajo. Compilar no requiere permisos de administrador; instalar el controlador sí.
+**回报率档位**：250 / 500 / 1000 Hz，热键 `Stadia + 方向上/下` 切换。
 
-```powershell
-git clone https://github.com/4c304af/StadiaToolBox.git
-cd StadiaToolBox
+## 构建
 
-# Si los scripts están bloqueados, solo para esta sesión.
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
-
-# Controlador, aplicación, biblioteca nativa e instalador.
-.\app\package.ps1 -Driver
-
-# Pruebas de traducción de entradas y del modelo de la aplicación.
-.\tests\run.ps1
-```
-
-El instalador se genera en `release/`. El código correspondiente se incluye como `Source.zip` dentro del instalador. `.build/` contiene únicamente archivos temporales de compilación.
-
-Si utilizas el ZIP de GitHub, extráelo y abre PowerShell en la carpeta que contiene `app`, `driver` y `tests`. Revisa los scripts antes de desbloquearlos si Windows los marca como descargados de Internet. La política del ejemplo no cambia la configuración permanente del equipo.
-
-| Ruta | Resultado |
-| --- | --- |
-| `release/StadiaToolBox.exe` | Aplicación WPF x64. |
-| `release/StadiaToolBox.exe.config` | Configuración de .NET Framework. |
-| `release/StadiaDevice.dll` | Consulta nativa de batería. |
-| `release/StadiaToolBox.Setup.exe` | Instalador con componentes y código fuente incorporados. |
-| `release/StadiaToolBox.Setup.exe.config` | Configuración del instalador. |
-| `release/SHA256.txt` | Huella del instalador generado localmente. |
-| `driver/out/pkg/` | Paquete del controlador UMDF compilado. |
-| `.build/` | Dependencias, objetos y resultados de pruebas. |
-
-Ejecuta `release/StadiaToolBox.Setup.exe` para instalar tu compilación. Abrir únicamente la aplicación no instala el controlador.
-
-Para construir por partes:
+要求：Windows x64、.NET Framework 4.8（`csc.exe`）、WDK（构建驱动时）。
 
 ```powershell
-.\driver\build.ps1       # Solo el controlador.
-.\app\build.ps1          # Aplicación y biblioteca nativa.
-.\app\package.ps1        # Instalador con el controlador ya construido.
-.\tests\run.ps1          # Requiere la aplicación compilada.
+cd app
+.\package.ps1           # 应用 + 安装器 + 更新器
+.\package.ps1 -Driver   # 同时构建驱动
 ```
 
-Si falta MSVC, revisa la carga de trabajo C++ de Visual Studio. Si faltan cabeceras o bibliotecas, instala el SDK indicado. Si falla la descarga del WDK, comprueba el acceso a NuGet. El controlador incorpora la fecha y versión de cada compilación; los binarios no tienen por qué ser idénticos entre compilaciones.
-
-## ⚙️ Uso
-
-La fuerza de vibración se aplica y guarda al mover las barras. Para botones, idioma y otros cambios del perfil, pulsa **Guardar y aplicar**. Cambiar de pestaña descarta los cambios del perfil sin guardar. La casilla de inicio con Windows se guarda inmediatamente. La vibración continua se detiene con **Detener**, al cambiar de pestaña o al cerrar la app.
-
-Los atajos de Windows requieren la app abierta. Los tiempos de respuesta mostrados en Ajustes miden consultas HID y actualización de la interfaz, no la latencia física completa hasta un juego. El audio del jack funciona por USB; no se ofrece audio Bluetooth ni activación de Wi-Fi.
-
-Los atajos también funcionan con la app minimizada en la bandeja. Para pulsar para hablar, configura la misma tecla o combinación en tu juego o aplicación de voz. El inicio con Windows abre StadiaToolBox en la bandeja al iniciar sesión con el usuario que lo activó.
-
-Los perfiles se guardan en `%LOCALAPPDATA%\StadiaStudio\profiles.json`. La app se instala en `%LOCALAPPDATA%\Programs\StadiaStudio`. Estos nombres internos se mantienen por compatibilidad con las versiones anteriores.
-
-## 📡 Firmware Bluetooth
-
-StadiaToolBox instala el firmware Bluetooth oficial del mando desde **Ajustes → Firmware Bluetooth**. El proceso sigue el método público del propio mando y solo escribe la imagen oficial de Google.
-
-1. Desenchufa el mando y mantén pulsado el botón **Menú** mientras conectas el USB. La luz de estado debe quedar apagada; si se enciende, desenchufa y repite.
-2. Pulsa a la vez **Menú + Asistente + A + Y** para entrar en modo de carga. No habrá ninguna reacción visible.
-3. Pulsa **Iniciar instalación** y espera sin desenchufar el mando hasta ver **Instalación completada**.
-
-La app descarga los archivos la primera vez desde un mirror público de los binarios oficiales y verifica su SHA-256 antes de escribir nada; se guardan en `%LOCALAPPDATA%\StadiaStudio\firmware`. También puedes elegir un archivo `.bin` local con **Seleccionar firmware local…**. Los mandos con números de serie 91-94 no admiten esta actualización y la app los rechaza. No desenchufes el mando durante la escritura.
-
-Tras la instalación, empareja el mando: mantén pulsado **Y + Stadia** 2 segundos (luz naranja) y añádelo en los ajustes Bluetooth de Windows.
-
-## 🔋 Batería: detección y activación
-
-No hay que activar una función del firmware ni instalar otra utilidad. Al detectar el mando, la app consulta el porcentaje en segundo plano mediante `StadiaDevice.dll` y repite la lectura cada **30 segundos**. El resultado aparece en la interfaz y en el icono de la bandeja.
-
-- **Bluetooth:** Windows debe enumerar el servicio BLE Battery Service (`0x180F`) del mando emparejado. La biblioteca busca Battery Level (`0x2A19`) en el mismo dispositivo y fuerza una lectura desde el mando. Valida una respuesta de un byte entre 0 y 100. No escribe en el servicio de batería ni modifica el servicio HID.
-- **USB:** busca la interfaz WinUSB del Stadia `VID_18D1 / PID_9400 / MI_00`. Solicita el dato con la petición de control `0x83` y recupera la respuesta con `0x84`, validando su formato y porcentaje. No escribe firmware.
-- **Carga:** muestra **Cargando** al detectar USB y **Carga completa** si además obtiene el 100 %. Es una indicación basada en la conexión: no mide corriente ni confirma que la batería esté cargándose físicamente.
-- **Avisos:** con los avisos habilitados, notifica conexión, desconexión, batería baja al **15 % o menos** y nivel del **100 %**. El aviso de nivel máximo requiere una lectura válida.
-
-Si aparece **Batería: no disponible**, no se ha podido consultar el nivel y no se inventa un porcentaje. En Bluetooth, apaga y enciende el mando y espera la siguiente lectura. Si persiste, comprueba el emparejamiento; quitarlo y volverlo a emparejar permite que Windows enumere de nuevo sus servicios. Por USB, comprueba la conexión de datos y la disponibilidad de la interfaz WinUSB. Que los botones funcionen no garantiza que Windows exponga la interfaz de batería.
-
-## 💬 Problemas, contribuciones y desinstalación
-
-Abre un [issue](https://github.com/4c304af/StadiaToolBox/issues) indicando versión de Windows, versión de la app, USB o Bluetooth y pasos para reproducir el fallo. El registro de instalación está en `%LOCALAPPDATA%\StadiaStudio\logs\driver-install.log`; revisa y elimina información personal antes de adjuntarlo.
-
-Las contribuciones mediante pull request son bienvenidas. Incluye los pasos de comprobación y ejecuta `tests/run.ps1` cuando cambies la configuración o la traducción de entradas. No subas dependencias descargadas, binarios generados, perfiles personales ni material de investigación de firmware.
-
-Desinstala StadiaToolBox desde **Aplicaciones instaladas** de Windows. Para retirar únicamente el controlador de una copia compilada:
+测试：
 
 ```powershell
-.\driver\install.ps1 -Uninstall
+cd tests
+.\run.ps1
 ```
 
-Solicita permisos de administrador, elimina los paquetes de este controlador y devuelve el mando al controlador HID incluido en Windows. Puede ser necesario volver a conectarlo.
+## 许可
 
-## 🤝 Compatibilidad, créditos y licencia
+**GPL-3.0** — 完整文本见 [LICENSE](LICENSE)。
 
-El transporte de vibración Bluetooth utiliza interfaces privadas de Windows, comprobadas en Windows 11 build 26200; pueden cambiar con las actualizaciones del sistema.
+驱动与界面部分的版权归属、派生关系与第三方声明见 [UPSTREAM-README.md](UPSTREAM-README.md)。
 
-## Distribución de firmware
+## 鸣谢
 
-Si este proyecto distribuye imágenes de firmware (`*.bin`) en Releases, revise primero [NOTICE-FIRMWARE.md](NOTICE-FIRMWARE.md): el firmware base pertenece a Google, se distribuye solo para uso personal y no comercial; el código de parche es MIT.
-GPL-3.0. El controlador parte de [aisk/WinStadia](https://github.com/aisk/WinStadia). Consulta [LICENSE](LICENSE) y [UPSTREAM-README.md](UPSTREAM-README.md). Proyecto independiente de Google y Microsoft.
+应用内「鸣谢」页列出全部参考的开源项目。
 
-**Código de terceros incorporado: [aisk/WinStadia](https://github.com/aisk/WinStadia).** Es la base del controlador nativo incluido en este repositorio, con modificaciones de StadiaToolBox. La integración comprende la estructura UMDF, la traducción de entradas Stadia a XInput y los transportes USB/Bluetooth en `driver/`, además de los scripts e INF derivados.
-
-Repositorio original completo: **https://github.com/aisk/WinStadia**.
-
-Referencia de origen: [commit e9e84a0a24c3cc13bf7cc7ac2b8baa2b653ce80a](https://github.com/aisk/WinStadia/commit/e9e84a0a24c3cc13bf7cc7ac2b8baa2b653ce80a). Se conservan los avisos de copyright. StadiaToolBox y sus modificaciones se distribuyen bajo GPL-3.0.
-
-El procedimiento de actualización del firmware sigue [GaryOderNichts/StadiaController](https://github.com/GaryOderNichts/StadiaController) (MIT) y los binarios públicos del actualizador oficial de Google conservados en [ChristopherKlay/stadiacontroller](https://github.com/ChristopherKlay/stadiacontroller). Escribir el firmware conlleva riesgos; revisa las fuentes y usa la herramienta bajo tu responsabilidad.
-
-## ✨ Desarrollo con ChatGPT / Codex
-
-El proyecto está gestionado y desarrollado con ayuda de **ChatGPT / Codex**, mediante **vibe coding**: el responsable define las funciones y revisa los resultados; Codex ayuda a implementar, investigar, documentar y ejecutar comprobaciones. Las pruebas con el mando físico y la revisión de cambios forman parte del trabajo. Esta asistencia no implica certificación ni respaldo de OpenAI, Google o Microsoft.
-
-La fuerza de vibración se aplica y guarda al mover las barras. Las pruebas usan la misma ganancia que los juegos. La app comprueba nuevas versiones al abrirse y cada seis horas; la descarga es manual desde Ajustes. `StadiaToolBox.Setup.exe` incluye app y controlador. `StadiaToolBox.Update.exe` actualiza solo la app, conserva perfiles y comprueba que el controlador instalado sea compatible; si no lo es, utiliza el instalador completo.
+本项目为社区非官方工具，与 Google 无关。

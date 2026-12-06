@@ -1,13 +1,10 @@
-> **Dieses Projekt ist eine Weiterentwicklung (Fork) von [minysito/StadiaLink](https://github.com/minysito/StadiaLink).**
-> Wir haben die Benutzeroberfläche (Material Design 3) auf Basis des ursprünglichen WPF-Tools neu aufgebaut, Berichtsraten-Diagnose, Firmware-Installer und Stick-Totzonen-Schemata ergänzt und vertreiben weiterhin unter GPL-3.0.
-> Die ursprünglichen Urheberrechtshinweise bleiben erhalten; vollständige Attribution siehe [UPSTREAM-README.md](UPSTREAM-README.md).
 
 <div align="center">
   <img src="app/assets/readme-logo-toolbox.svg" width="112" height="112" alt="StadiaToolBox-Logo">
   <h1>StadiaToolBox</h1>
   <p><strong>Dein Stadia. Deine Einstellungen.</strong></p>
   <p>Stadia-Controller für Windows 11 x64 konfigurieren · Version 1.0.2</p>
-  <p><a href="https://github.com/minysito/StadiaLink/releases/latest"><strong>⬇ Herunterladen</strong></a> · <a href="https://github.com/minysito/StadiaLink/issues">Problem melden</a> · <a href="LICENSE">GPL-3.0</a></p>
+  <p><a href="https://github.com/4c304af/StadiaToolBox/releases/latest"><strong>⬇ Herunterladen</strong></a> · <a href="https://github.com/4c304af/StadiaToolBox/issues">Problem melden</a> · <a href="LICENSE">GPL-3.0</a></p>
   <p>🪟 Windows 11 x64 &nbsp; · &nbsp; 🎮 XInput &nbsp; · &nbsp; 🔗 USB + Bluetooth</p>
   <p><a href="README.md"><img src="app/assets/flag-es.svg" width="24" height="16" alt="ES"> Español</a> &nbsp; | &nbsp; <a href="README.en.md"><img src="app/assets/flag-en.svg" width="24" height="16" alt="EN"> English</a> &nbsp; | &nbsp; <a href="README.fr.md"><img src="app/assets/flag-fr.svg" width="24" height="16" alt="FR"> Français</a> &nbsp; | &nbsp; <strong><img src="app/assets/flag-de.svg" width="24" height="16" alt="DE"> Deutsch</strong> &nbsp; | &nbsp; <a href="README.zh.md"><img src="app/assets/flag-zh.svg" width="24" height="16" alt="ZH"> 中文</a></p>
 </div>
@@ -27,7 +24,7 @@
 
 ## 🚀 Installation
 
-Lade `StadiaToolBox.Setup.exe` unter [Releases](https://github.com/minysito/StadiaLink/releases/latest) herunter, starte das Installationsprogramm und bestätige die Administratorabfrage für den Treiber. Verbinde den Controller über USB oder kopple ihn in den Windows-Bluetooth-Einstellungen und schalte ihn ein. StadiaToolBox erkennt den verfügbaren Controller.
+Lade `StadiaToolBox.Setup.exe` unter [Releases](https://github.com/4c304af/StadiaToolBox/releases/latest) herunter, starte das Installationsprogramm und bestätige die Administratorabfrage für den Treiber. Verbinde den Controller über USB oder kopple ihn in den Windows-Bluetooth-Einstellungen und schalte ihn ein. StadiaToolBox erkennt den verfügbaren Controller.
 
 Bluetooth setzt die Bluetooth-Firmware des Controllers voraus. StadiaToolBox kann sie über **Einstellungen → Bluetooth-Firmware** mit der offiziellen Methode des Controllers installieren. Das Installationsprogramm enthält die Komponenten und den zugehörigen Quellcode und funktioniert offline. Es nutzt .NET Framework 4.8 und Windows-Komponenten; zusätzliche Controller-Emulatoren oder Laufzeitumgebungen von Drittanbietern sind nicht erforderlich.
 
@@ -120,7 +117,7 @@ Es ist keine Firmware-Aktivierung und kein zusätzliches Programm erforderlich. 
 
 ## 💬 Probleme, Beiträge und Deinstallation
 
-Öffne ein [Issue](https://github.com/minysito/StadiaLink/issues) mit Windows-Version, App-Version, Verbindungstyp und Schritten zur Reproduktion. Das Installationsprotokoll liegt unter `%LOCALAPPDATA%\StadiaStudio\logs\driver-install.log`; entferne persönliche Informationen vor dem Teilen.
+Öffne ein [Issue](https://github.com/4c304af/StadiaToolBox/issues) mit Windows-Version, App-Version, Verbindungstyp und Schritten zur Reproduktion. Das Installationsprotokoll liegt unter `%LOCALAPPDATA%\StadiaStudio\logs\driver-install.log`; entferne persönliche Informationen vor dem Teilen.
 
 Pull Requests sind willkommen. Beschreibe die Prüfungen und führe bei Änderungen an Konfiguration oder Eingabeübersetzung `tests/run.ps1` aus. Lade keine heruntergeladenen Abhängigkeiten, erzeugten Binärdateien, persönlichen Profile oder Firmware-Forschungsmaterialien hoch.
 

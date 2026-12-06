@@ -1,13 +1,10 @@
-> **This project is a secondary development (fork) of [minysito/StadiaLink](https://github.com/minysito/StadiaLink).**
-> We rebuilt the interface (Material Design 3) on top of the original WPF tool, added report-rate diagnostics, a firmware installer and stick deadzone schemes, and continue to distribute under GPL-3.0.
-> Original copyright notices are retained; see [UPSTREAM-README.md](UPSTREAM-README.md) for full attribution.
 
 <div align="center">
   <img src="app/assets/readme-logo-toolbox.svg" width="112" height="112" alt="StadiaToolBox logo">
   <h1>StadiaToolBox</h1>
   <p><strong>Your Stadia. Your way.</strong></p>
   <p>Stadia controller configuration for Windows 11 x64 · Version 1.0.2</p>
-  <p><a href="https://github.com/minysito/StadiaLink/releases/latest"><strong>⬇ Download</strong></a> · <a href="https://github.com/minysito/StadiaLink/issues">Report an issue</a> · <a href="LICENSE">GPL-3.0</a></p>
+  <p><a href="https://github.com/4c304af/StadiaToolBox/releases/latest"><strong>⬇ Download</strong></a> · <a href="https://github.com/4c304af/StadiaToolBox/issues">Report an issue</a> · <a href="LICENSE">GPL-3.0</a></p>
   <p>🪟 Windows 11 x64 &nbsp; · &nbsp; 🎮 XInput &nbsp; · &nbsp; 🔗 USB + Bluetooth</p>
   <p><a href="README.md"><img src="app/assets/flag-es.svg" width="24" height="16" alt="ES"> Español</a> &nbsp; | &nbsp; <strong><img src="app/assets/flag-en.svg" width="24" height="16" alt="EN"> English</strong> &nbsp; | &nbsp; <a href="README.fr.md"><img src="app/assets/flag-fr.svg" width="24" height="16" alt="FR"> Français</a> &nbsp; | &nbsp; <a href="README.de.md"><img src="app/assets/flag-de.svg" width="24" height="16" alt="DE"> Deutsch</a> &nbsp; | &nbsp; <a href="README.zh.md"><img src="app/assets/flag-zh.svg" width="24" height="16" alt="ZH"> 中文</a></p>
 </div>
@@ -27,7 +24,7 @@
 
 ## 🚀 Installation
 
-Download `StadiaToolBox.Setup.exe` from [Releases](https://github.com/minysito/StadiaLink/releases/latest), run it and approve the administrator prompt for driver installation. Connect your controller by USB or pair it in Windows Bluetooth settings and turn it on. StadiaToolBox detects the available controller.
+Download `StadiaToolBox.Setup.exe` from [Releases](https://github.com/4c304af/StadiaToolBox/releases/latest), run it and approve the administrator prompt for driver installation. Connect your controller by USB or pair it in Windows Bluetooth settings and turn it on. StadiaToolBox detects the available controller.
 
 Bluetooth requires the controller's Bluetooth firmware. StadiaToolBox can install it from **Settings → Bluetooth firmware** using the controller's official flashing method. The installer includes its components and corresponding source code and works offline. It uses .NET Framework 4.8 and Windows components; no third-party controller emulator or additional runtime is required.
 
@@ -120,7 +117,7 @@ No firmware activation or separate utility is needed. After detecting a controll
 
 ## 💬 Issues, contributions and removal
 
-Open an [issue](https://github.com/minysito/StadiaLink/issues) with Windows version, app version, connection type and reproduction steps. Installation logs are at `%LOCALAPPDATA%\StadiaStudio\logs\driver-install.log`; remove personal information before sharing them.
+Open an [issue](https://github.com/4c304af/StadiaToolBox/issues) with Windows version, app version, connection type and reproduction steps. Installation logs are at `%LOCALAPPDATA%\StadiaStudio\logs\driver-install.log`; remove personal information before sharing them.
 
 Pull requests are welcome. Describe your checks and run `tests/run.ps1` when changing configuration or input translation. Do not commit downloaded dependencies, generated binaries, personal profiles or firmware research material.
 
