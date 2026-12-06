@@ -55,7 +55,10 @@ namespace StadiaStudio {
             if(StartWithWindows!=enabled)throw new IOException("No se pudo guardar el inicio con Windows.");
         }
         public static bool Notifications {get{using(RegistryKey key=Registry.CurrentUser.OpenSubKey(@"Software\StadiaStudio"))return key==null||Convert.ToInt32(key.GetValue("Notifications",1))!=0;}}
-        public static void SavePreferences(bool startup,bool notifications){using(RegistryKey key=Registry.CurrentUser.CreateSubKey(@"Software\Microsoft\Windows\CurrentVersion\Run")){if(startup)key.SetValue("StadiaStudio","\""+Path.Combine(InstallDirectory,"StadiaLink.exe")+"\" --tray");else key.DeleteValue("StadiaStudio",false);}using(RegistryKey key=Registry.CurrentUser.CreateSubKey(@"Software\StadiaStudio"))key.SetValue("Notifications",notifications?1:0,RegistryValueKind.DWord);}
+        public static bool TrayMinimize {get{using(RegistryKey key=Registry.CurrentUser.OpenSubKey(@"Software\StadiaStudio"))return key==null||Convert.ToInt32(key.GetValue("TrayMinimize",1))!=0;}}
+        public static bool TrayHintShown {get{using(RegistryKey key=Registry.CurrentUser.OpenSubKey(@"Software\StadiaStudio"))return key!=null&&Convert.ToInt32(key.GetValue("TrayHint",0))!=0;}}
+        public static void SaveTrayHint(){using(RegistryKey key=Registry.CurrentUser.CreateSubKey(@"Software\StadiaStudio"))key.SetValue("TrayHint",1,RegistryValueKind.DWord);}
+        public static void SavePreferences(bool startup,bool notifications,bool trayMinimize=true){using(RegistryKey key=Registry.CurrentUser.CreateSubKey(@"Software\Microsoft\Windows\CurrentVersion\Run")){if(startup)key.SetValue("StadiaStudio","\""+Path.Combine(InstallDirectory,"StadiaLink.exe")+"\" --tray");else key.DeleteValue("StadiaStudio",false);}using(RegistryKey key=Registry.CurrentUser.CreateSubKey(@"Software\StadiaStudio")){key.SetValue("Notifications",notifications?1:0,RegistryValueKind.DWord);key.SetValue("TrayMinimize",trayMinimize?1:0,RegistryValueKind.DWord);}}
         public static void UnregisterApp() {using(RegistryKey key=Registry.CurrentUser.OpenSubKey(@"Software\Microsoft\Windows\CurrentVersion\Run",true)){if(key!=null)key.DeleteValue("StadiaStudio",false);}if(File.Exists(Shortcut))File.Delete(Shortcut);Registry.CurrentUser.DeleteSubKeyTree(@"Software\Microsoft\Windows\CurrentVersion\Uninstall\StadiaStudio",false);}
     }
 }
