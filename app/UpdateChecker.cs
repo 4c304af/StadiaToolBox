@@ -19,7 +19,7 @@ namespace StadiaStudio {
         public Version Version;
     }
     public static class UpdateChecker {
-        public const string ReleasesUrl="https://github.com/minysito/StadiaLink/releases/latest";
+        public const string ReleasesUrl="https://github.com/4c304af/StadiaToolBox/releases/latest";
         public static Version Current {get{return Assembly.GetExecutingAssembly().GetName().Version;}}
         public static PublishedRelease Parse(string json){
             PublishedRelease release;
@@ -28,15 +28,15 @@ namespace StadiaStudio {
             if(release==null||release.Draft||release.Prerelease||String.IsNullOrWhiteSpace(release.Tag)||
                !System.Version.TryParse(release.Tag.TrimStart('v','V'),out version)||
                !Uri.TryCreate(release.Url,UriKind.Absolute,out uri)||uri.Scheme!="https"||uri.Host!="github.com"||
-               !uri.AbsolutePath.StartsWith("/minysito/StadiaLink/releases/tag/",StringComparison.Ordinal)||!String.IsNullOrEmpty(uri.UserInfo))return null;
+               !uri.AbsolutePath.StartsWith("/4c304af/StadiaToolBox/releases/tag/",StringComparison.Ordinal)||!String.IsNullOrEmpty(uri.UserInfo))return null;
             release.Version=Normalize(version);return release;
         }
         public static Version Normalize(Version version){return new Version(version.Major,version.Minor,Math.Max(0,version.Build),Math.Max(0,version.Revision));}
         public static bool IsNewer(PublishedRelease release,Version current){return release!=null&&release.Version>Normalize(current);}
         public static Task<PublishedRelease> Check(){return Task.Run(()=>{
             ServicePointManager.SecurityProtocol|=SecurityProtocolType.Tls12;
-            var request=(HttpWebRequest)WebRequest.Create("https://api.github.com/repos/minysito/StadiaLink/releases/latest");
-            request.UserAgent="StadiaLink/"+Current;request.Accept="application/vnd.github+json";request.Headers["X-GitHub-Api-Version"]="2022-11-28";
+            var request=(HttpWebRequest)WebRequest.Create("https://api.github.com/repos/4c304af/StadiaToolBox/releases/latest");
+            request.UserAgent="StadiaToolBox/"+Current;request.Accept="application/vnd.github+json";request.Headers["X-GitHub-Api-Version"]="2022-11-28";
             request.Timeout=request.ReadWriteTimeout=10000;request.AllowAutoRedirect=false;
             using(var response=(HttpWebResponse)request.GetResponse())using(var stream=response.GetResponseStream())using(var reader=new StreamReader(stream)){
                 char[] buffer=new char[4096];var body=new StringBuilder();int count;
@@ -45,7 +45,7 @@ namespace StadiaStudio {
             }
         });}
         public static void Verify(){
-            const string valid="{\"tag_name\":\"v1.0.10\",\"html_url\":\"https://github.com/minysito/StadiaLink/releases/tag/v1.0.10\"}";
+            const string valid="{\"tag_name\":\"v1.0.10\",\"html_url\":\"https://github.com/4c304af/StadiaToolBox/releases/tag/v1.0.10\"}";
             var release=Parse(valid);
             if(!IsNewer(release,new Version(1,0,2))||IsNewer(release,new Version(1,0,10,0))||IsNewer(release,new Version(2,0)))throw new Exception("Update version ordering failed.");
             if(Parse(valid.Replace("github.com","example.org"))!=null||Parse(valid.Replace("v1.0.10","v1.1.0-beta"))!=null||Parse(valid.Replace("}",",\"draft\":true}"))!=null||Parse(valid.Replace("}",",\"prerelease\":true}"))!=null)throw new Exception("Untrusted or preview release accepted.");
