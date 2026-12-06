@@ -1,6 +1,6 @@
-> **本项目是 [minysito/StadiaLink](https://github.com/minysito/StadiaLink) 的二次开发（fork）。**
-> 在原作者 WPF 配置工具的基础上重构了界面（Material Design 3），增加了回报率诊断、固件安装器与摇杆死区方案，并以 GPL-3.0 继续分发。
-> 原作者版权声明保留；详细归属见 [UPSTREAM-README.md](UPSTREAM-README.md)。
+> **Este proyecto es un desarrollo secundario (fork) de [minysito/StadiaLink](https://github.com/minysito/StadiaLink).**
+> Reconstruimos la interfaz (Material Design 3) sobre la base de la herramienta WPF original, añadimos diagnóstico de frecuencia de informes, instalador de firmware y esquemas de zona muerta del stick, y seguimos distribuyendo bajo GPL-3.0.
+> Se conservan los avisos de copyright originales; consulta [UPSTREAM-README.md](UPSTREAM-README.md) para el detalle de la atribución.
 
 <div align="center">
   <img src="app/assets/readme-logo-toolbox.svg" width="112" height="112" alt="StadiaToolBox logo">

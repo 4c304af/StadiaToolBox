@@ -1,3 +1,7 @@
+> **本项目是 [minysito/StadiaLink](https://github.com/minysito/StadiaLink) 的二次开发（fork）。**
+> 在原作者 WPF 配置工具的基础上重构了界面（Material Design 3），增加了回报率诊断、固件安装器与摇杆死区方案，并以 GPL-3.0 继续分发。
+> 原作者版权声明保留；详细归属见 [UPSTREAM-README.md](UPSTREAM-README.md)。
+
 <div align="center">
   <img src="app/assets/readme-logo-toolbox.svg" width="112" height="112" alt="StadiaToolBox logo">
   <h1>StadiaToolBox</h1>

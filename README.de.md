@@ -1,3 +1,7 @@
+> **Dieses Projekt ist eine Weiterentwicklung (Fork) von [minysito/StadiaLink](https://github.com/minysito/StadiaLink).**
+> Wir haben die Benutzeroberfläche (Material Design 3) auf Basis des ursprünglichen WPF-Tools neu aufgebaut, Berichtsraten-Diagnose, Firmware-Installer und Stick-Totzonen-Schemata ergänzt und vertreiben weiterhin unter GPL-3.0.
+> Die ursprünglichen Urheberrechtshinweise bleiben erhalten; vollständige Attribution siehe [UPSTREAM-README.md](UPSTREAM-README.md).
+
 <div align="center">
   <img src="app/assets/readme-logo-toolbox.svg" width="112" height="112" alt="StadiaToolBox-Logo">
   <h1>StadiaToolBox</h1>
