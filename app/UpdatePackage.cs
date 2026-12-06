@@ -29,7 +29,7 @@ namespace StadiaStudio {
             Directory.CreateDirectory(stage);
             try{
                 SetupEntry.Extract(stage);
-                string installed=Path.Combine(root,"StadiaLink.exe"),marker=Path.Combine(root,"Driver.sha256");
+                string installed=Path.Combine(root,"StadiaToolBox.exe"),marker=Path.Combine(root,"Driver.sha256");
                 string expected=Path.Combine(stage,"Driver.sha256");
                 if(!File.Exists(installed)||!File.Exists(marker)||!File.Exists(expected)||
                    File.ReadAllText(marker).Trim()!=File.ReadAllText(expected).Trim())throw new InvalidOperationException("Esta actualización requiere el instalador completo.");
