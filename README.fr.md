@@ -146,3 +146,7 @@ La procédure de mise à jour du firmware suit [GaryOderNichts/StadiaController]
 Le projet est géré et développé avec **ChatGPT / Codex**, selon une approche de **vibe coding** : le responsable définit les fonctionnalités et examine les résultats ; Codex aide à implémenter, rechercher, documenter et vérifier. Les tests sur la manette physique et la revue des changements font partie du travail. Cette assistance n'implique aucune certification ni approbation d'OpenAI, Google ou Microsoft.
 
 Le gain de vibration est appliqué et enregistré en déplaçant les curseurs. Les tests utilisent le même gain que les jeux. L’application recherche les nouvelles versions au démarrage et toutes les six heures ; le téléchargement est manuel dans les paramètres. `StadiaToolBox.Setup.exe` inclut l’application et le pilote. `StadiaToolBox.Update.exe` met à jour uniquement l’application, conserve les profils et exige un pilote installé compatible ; sinon, utilisez l’installateur complet.
+
+## Mention
+
+Ce projet est un développement secondaire (fork) de **minysito/StadiaLink** : l'interface a été reconstruite (Material Design 3) sur la base de l''outil WPF original, avec ajout du diagnostic de fréquence des rapports, de l''installateur de firmware et de schémas de zone morte, et reste distribué sous GPL-3.0. Les mentions de copyright originales sont conservées ; voir [UPSTREAM-README.md](UPSTREAM-README.md).

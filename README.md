@@ -77,3 +77,7 @@ cd tests
 应用内「鸣谢」页列出全部参考的开源项目。
 
 本项目为社区非官方工具，与 Google 无关。
+
+## 声明
+
+本项目是 **minysito/StadiaLink** 的二次开发（fork）：在其 WPF 配置工具基础上重构了界面（Material Design 3），增加了回报率诊断、固件安装器与摇杆死区方案，并以 GPL-3.0 继续分发。原作者版权声明保留，完整归属见 [UPSTREAM-README.md](UPSTREAM-README.md)。

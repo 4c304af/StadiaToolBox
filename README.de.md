@@ -146,3 +146,7 @@ Das Firmware-Aktualisierungsverfahren folgt [GaryOderNichts/StadiaController](ht
 Das Projekt wird mit **ChatGPT / Codex** verwaltet und entwickelt, im Rahmen von **Vibe Coding**: Der Projektverantwortliche legt Funktionen fest und prüft die Ergebnisse; Codex unterstützt Implementierung, Recherche, Dokumentation und Prüfungen. Tests mit dem physischen Controller und die Prüfung der Änderungen gehören dazu. Diese Unterstützung bedeutet keine Zertifizierung oder Empfehlung durch OpenAI, Google oder Microsoft.
 
 Die Vibrationsverstärkung wird beim Verschieben der Regler angewendet und gespeichert. Tests verwenden dieselbe Verstärkung wie Spiele. Die App sucht beim Start und alle sechs Stunden nach neuen Versionen; der Download erfolgt manuell in den Einstellungen. `StadiaToolBox.Setup.exe` enthält App und Treiber. `StadiaToolBox.Update.exe` aktualisiert nur die App, erhält Profile und benötigt einen kompatiblen installierten Treiber; andernfalls das vollständige Installationsprogramm verwenden.
+
+## Hinweis
+
+Dieses Projekt ist eine Weiterentwicklung (Fork) von **minysito/StadiaLink**: Die Benutzeroberfläche wurde (Material Design 3) auf Basis des ursprünglichen WPF-Tools neu aufgebaut, ergänzt um Berichtsraten-Diagnose, Firmware-Installer und Stick-Totzonen-Schemata, und wird weiterhin unter GPL-3.0 vertrieben. Die ursprünglichen Urheberrechtshinweise bleiben erhalten; vollständige Attribution siehe [UPSTREAM-README.md](UPSTREAM-README.md).
