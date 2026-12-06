@@ -357,14 +357,15 @@ namespace StadiaStudio {
             intro.Children.Add(Ui.T("本项目为社区非官方工具，与 Google 无关。",11,Ui.Muted));
             content.Children.Add(Ui.Card(intro));content.Children.Add(Ui.Gap(16));
             var projects=new[]{
-                new[]{"minysito/StadiaLink","WPF 配置工具基础（MIT）","https://github.com/minysito/StadiaLink"},
+                new[]{"minysito/StadiaLink","WPF 配置工具基础（GPL-3.0）","https://github.com/minysito/StadiaLink"},
+                new[]{"aisk/WinStadia","驱动基础（GPL-3.0）","https://github.com/aisk/WinStadia"},
                 new[]{"GaryOderNichts/StadiaController","SDP / flashloader 刷机工具链（MIT）","https://github.com/GaryOderNichts/StadiaController"},
-                new[]{"tchebb/nxp-sdp-overrun","NXP i.MX SDP HAB 绕过（MIT）","https://github.com/tchebb/nxp-sdp-overrun"},
+                new[]{"tchebb/nxp-sdp-overrun","NXP i.MX SDP HAB 绕过（GPL-3.0，仅脚本调用）","https://github.com/tchebb/nxp-sdp-overrun"},
                 new[]{"rinkehorb/stadia-rate-firmware","RATE-B 1000 Hz 固件与 A/B/C 死区几何（MIT）","https://github.com/rinkehorb/stadia-rate-firmware"},
-                new[]{"TommyLiu06/Stadia-Xbox-Firmware","Xbox 身份固件与摇杆死区验收（MIT）","https://github.com/TommyLiu06/Stadia-Xbox-Firmware"},
-                new[]{"ikun3874/StadiaLink","径向摇杆死区补偿参考（MIT）","https://github.com/ikun3874/StadiaLink"},
-                new[]{"YUYEYU1412/Stadia-Flasher","Windows 刷机工具参考","https://github.com/YUYEYU1412/Stadia-Flasher"},
-                new[]{"Google Stadia","原厂固件、硬件与逆向工程资料","https://stadia.google.com"},
+                new[]{"TommyLiu06/Stadia-Xbox-Firmware","Xbox 身份固件与摇杆死区验收（无 LICENSE，仅参考方法）","https://github.com/TommyLiu06/Stadia-Xbox-Firmware"},
+                new[]{"ikun3874/StadiaLink","径向摇杆死区补偿参考（GPL-3.0）","https://github.com/ikun3874/StadiaLink"},
+                new[]{"YUYEYU1412/Stadia-Flasher","Windows 刷机工具参考（见其仓库）","https://github.com/YUYEYU1412/Stadia-Flasher"},
+                new[]{"Google Stadia","原厂固件、硬件与逆向工程资料（专有）","https://stadia.google.com"},
                 new[]{"Microsoft WPF / Windows HID","桌面 UI 与 HID 平台支持","https://learn.microsoft.com/windows/"}
             };
             foreach(var p in projects){
