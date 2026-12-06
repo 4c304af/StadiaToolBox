@@ -1,3 +1,7 @@
+// StadiaToolBox driver - SPDX-License-Identifier: GPL-3.0
+// Copyright (C) 2026 StadiaToolBox contributors
+// Derived from aisk/WinStadia (GPL-3.0); original notices retained.
+
 // Shared between the HID side presenting an Xbox controller (winstadia.c), the
 // Stadia protocol (stadia.c) and the transports that reach the controller
 // (usb.c, bluetooth.c).

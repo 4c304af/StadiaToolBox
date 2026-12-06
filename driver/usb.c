@@ -1,3 +1,7 @@
+// StadiaToolBox driver - SPDX-License-Identifier: GPL-3.0
+// Copyright (C) 2026 StadiaToolBox contributors
+// Derived from aisk/WinStadia (GPL-3.0); original notices retained.
+
 // USB transport: the driver takes the place of hidusb on the controller's HID
 // interface and talks to the endpoints itself. WinUSB sits below and carries
 // the transfers.

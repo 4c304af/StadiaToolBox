@@ -1,3 +1,7 @@
+// StadiaToolBox driver - SPDX-License-Identifier: GPL-3.0
+// Copyright (C) 2026 StadiaToolBox contributors
+// Derived from aisk/WinStadia (GPL-3.0); original notices retained.
+
 // Versioned configuration shared by the driver and its desktop application.
 // This module contains no WDF calls, so the real translation can be tested.
 #pragma once

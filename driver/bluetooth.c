@@ -1,3 +1,7 @@
+// StadiaToolBox driver - SPDX-License-Identifier: GPL-3.0
+// Copyright (C) 2026 StadiaToolBox contributors
+// Derived from aisk/WinStadia (GPL-3.0); original notices retained.
+
 // Bluetooth transport: the inbox HID over GATT driver stays in the stack and
 // this driver sits on top of it, in the same driver host. It asks the driver
 // below for Stadia input reports the way the HID class driver would, and hands

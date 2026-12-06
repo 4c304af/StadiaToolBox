@@ -1,3 +1,7 @@
+// StadiaToolBox driver - SPDX-License-Identifier: GPL-3.0
+// Copyright (C) 2026 StadiaToolBox contributors
+// Derived from aisk/WinStadia (GPL-3.0); original notices retained.
+
 ﻿// UMDF2 HID transport minidriver that presents a Stadia controller as an Xbox
 // Wireless Controller, in the HID format those use over Bluetooth.
 //

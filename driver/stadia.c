@@ -1,3 +1,7 @@
+// StadiaToolBox driver - SPDX-License-Identifier: GPL-3.0
+// Copyright (C) 2026 StadiaToolBox contributors
+// Derived from aisk/WinStadia (GPL-3.0); original notices retained.
+
 // Stadia protocol: translates the controller's input reports to Xbox controls
 // and rumble to its output report. The transports (usb.c, bluetooth.c) carry
 // the reports.

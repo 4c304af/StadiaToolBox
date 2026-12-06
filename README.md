@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="app/assets/readme-logo.svg" width="112" height="112" alt="StadiaLink logo">
-  <h1>StadiaLink</h1>
+  <img src="app/assets/readme-logo.svg" width="112" height="112" alt="StadiaToolBox logo">
+  <h1>StadiaToolBox</h1>
   <p><strong>Tu Stadia. A tu manera.</strong></p>
   <p>Configuración del mando Stadia para Windows 11 x64 · Versión 1.0.2</p>
   <p><a href="https://github.com/minysito/StadiaLink/releases/latest"><strong>⬇ Descargar</strong></a> · <a href="https://github.com/minysito/StadiaLink/issues">Comunicar un problema</a> · <a href="LICENSE">GPL-3.0</a></p>
@@ -23,14 +23,14 @@
 
 ## 🚀 Instalación
 
-Ejecuta `StadiaLink.Setup.exe`. La instalación del controlador requiere permiso de administrador. El instalador incluye sus componentes y funciona sin Internet. Empareja el mando desde los ajustes Bluetooth de Windows o conéctalo por USB.
+Ejecuta `StadiaToolBox.Setup.exe`. La instalación del controlador requiere permiso de administrador. El instalador incluye sus componentes y funciona sin Internet. Empareja el mando desde los ajustes Bluetooth de Windows o conéctalo por USB.
 
 Descarga el instalador desde [Releases](https://github.com/minysito/StadiaLink/releases/latest). Para Bluetooth, el mando debe tener el firmware Bluetooth instalado; StadiaLink puede instalarlo desde **Ajustes → Firmware Bluetooth** siguiendo el método oficial. No requiere emuladores de mando ni runtimes adicionales de terceros: utiliza .NET Framework 4.8 y componentes de Windows.
 
 Comprueba la descarga comparando el resultado con `SHA256SUMS.txt` de la misma versión:
 
 ```powershell
-Get-FileHash .\StadiaLink.Setup.exe -Algorithm SHA256
+Get-FileHash .\StadiaToolBox.Setup.exe -Algorithm SHA256
 ```
 
 ## 🛠 Compilación
@@ -70,13 +70,13 @@ Si utilizas el ZIP de GitHub, extráelo y abre PowerShell en la carpeta que cont
 | `release/StadiaLink.exe` | Aplicación WPF x64. |
 | `release/StadiaLink.exe.config` | Configuración de .NET Framework. |
 | `release/StadiaDevice.dll` | Consulta nativa de batería. |
-| `release/StadiaLink.Setup.exe` | Instalador con componentes y código fuente incorporados. |
-| `release/StadiaLink.Setup.exe.config` | Configuración del instalador. |
+| `release/StadiaToolBox.Setup.exe` | Instalador con componentes y código fuente incorporados. |
+| `release/StadiaToolBox.Setup.exe.config` | Configuración del instalador. |
 | `release/SHA256.txt` | Huella del instalador generado localmente. |
 | `driver/out/pkg/` | Paquete del controlador UMDF compilado. |
 | `.build/` | Dependencias, objetos y resultados de pruebas. |
 
-Ejecuta `release/StadiaLink.Setup.exe` para instalar tu compilación. Abrir únicamente la aplicación no instala el controlador.
+Ejecuta `release/StadiaToolBox.Setup.exe` para instalar tu compilación. Abrir únicamente la aplicación no instala el controlador.
 
 Para construir por partes:
 
@@ -154,4 +154,4 @@ El procedimiento de actualización del firmware sigue [GaryOderNichts/StadiaCont
 
 El proyecto está gestionado y desarrollado con ayuda de **ChatGPT / Codex**, mediante **vibe coding**: el responsable define las funciones y revisa los resultados; Codex ayuda a implementar, investigar, documentar y ejecutar comprobaciones. Las pruebas con el mando físico y la revisión de cambios forman parte del trabajo. Esta asistencia no implica certificación ni respaldo de OpenAI, Google o Microsoft.
 
-La fuerza de vibración se aplica y guarda al mover las barras. Las pruebas usan la misma ganancia que los juegos. La app comprueba nuevas versiones al abrirse y cada seis horas; la descarga es manual desde Ajustes. `StadiaLink.Setup.exe` incluye app y controlador. `StadiaLink.Update.exe` actualiza solo la app, conserva perfiles y comprueba que el controlador instalado sea compatible; si no lo es, utiliza el instalador completo.
+La fuerza de vibración se aplica y guarda al mover las barras. Las pruebas usan la misma ganancia que los juegos. La app comprueba nuevas versiones al abrirse y cada seis horas; la descarga es manual desde Ajustes. `StadiaToolBox.Setup.exe` incluye app y controlador. `StadiaLink.Update.exe` actualiza solo la app, conserva perfiles y comprueba que el controlador instalado sea compatible; si no lo es, utiliza el instalador completo.
