@@ -1,0 +1,373 @@
+Mando|Controller|Manette|Controller|手柄
+Sticks y gatillos|Sticks and triggers|Sticks et gâchettes|Sticks und Trigger|摇杆与扳机
+Vibración|Vibration|Vibration|Vibration|振动
+Perfiles|Profiles|Profils|Profile|配置
+Aplicación|Application|Application|Anwendung|应用
+Idioma|Language|Langue|Sprache|语言
+Guardar y aplicar|Save and apply|Enregistrer et appliquer|Speichern und anwenden|保存并应用
+Los cambios se descartan al cambiar de pestaña.|Unsaved changes are discarded when switching tabs.|Les modifications non enregistrées sont annulées en changeant d’onglet.|Ungespeicherte Änderungen werden beim Tabwechsel verworfen.|切换标签页时未保存的更改将被丢弃。
+Configuración del mando|Controller settings|Réglages de la manette|Controller-Einstellungen|手柄设置
+Buscando tu Stadia…|Looking for your Stadia…|Recherche de votre Stadia…|Stadia wird gesucht…|正在查找你的 Stadia…
+Buscando mando|Looking for controller|Recherche de la manette|Controller wird gesucht|正在查找手柄
+Sin conexión|Disconnected|Déconnecté|Nicht verbunden|未连接
+●  MANDO CONECTADO|●  CONTROLLER CONNECTED|●  MANETTE CONNECTÉE|●  CONTROLLER VERBUNDEN|●  手柄已连接
+○  SIN CONEXIÓN|○  DISCONNECTED|○  DÉCONNECTÉ|○  NICHT VERBUNDEN|○  未连接
+●  BUSCANDO|●  SEARCHING|●  RECHERCHE|●  SUCHE|●  正在查找
+Enciende tu Stadia|Turn on your Stadia|Allumez votre Stadia|Stadia einschalten|打开你的 Stadia
+Conectado por USB|Connected via USB|Connecté en USB|Über USB verbunden|通过 USB 连接
+Batería: |Battery: |Batterie : |Akku: |电池: 
+Batería: —|Battery: —|Batterie : —|Akku: —|电池: —
+Batería: no disponible|Battery: unavailable|Batterie : indisponible|Akku: nicht verfügbar|电池: 不可用
+Asignación|Mapping|Affectation|Belegung|按键映射
+Selecciona un botón y su función.|Select a button and its function.|Choisissez un bouton et sa fonction.|Taste und Funktion auswählen.|选择一个按键及其功能。
+Botón físico|Physical button|Bouton physique|Physische Taste|物理按键
+Función|Function|Fonction|Funktion|功能
+Pulsa un botón del dibujo para cambiar su función.|Click a button in the drawing to change its function.|Cliquez sur un bouton du dessin pour modifier sa fonction.|Eine Taste in der Zeichnung anklicken, um ihre Funktion zu ändern.|点击图中的按键以更改其功能。
+Gatillo izquierdo|Left trigger|Gâchette gauche|Linker Trigger|左扳机
+Gatillo derecho|Right trigger|Gâchette droite|Rechter Trigger|右扳机
+StadiaLink debe estar abierto para las acciones de Windows.|StadiaLink must remain open for Windows actions.|StadiaLink doit rester ouvert pour les actions Windows.|StadiaLink muss für Windows-Aktionen geöffnet bleiben.|Windows 操作需要保持 StadiaLink 打开。
+Los controles Xbox siguen activos al cerrar la app.|Xbox mappings remain active after closing the app.|Les affectations Xbox restent actives après la fermeture.|Xbox-Belegungen bleiben nach dem Schließen aktiv.|关闭应用后 Xbox 映射仍然有效。
+Probar vibración|Test vibration|Tester la vibration|Vibration testen|测试振动
+Restaurar este perfil|Reset this profile|Réinitialiser ce profil|Dieses Profil zurücksetzen|重置此配置
+Cambios sin aplicar|Unapplied changes|Modifications non appliquées|Nicht angewendete Änderungen|未应用的更改
+Sin cambios|No changes|Aucune modification|Keine Änderungen|无更改
+Puedes repetir una función en varios botones o dejar una entrada sin asignar.|You can assign one function to several buttons or leave an input unmapped.|Une fonction peut être affectée à plusieurs boutons ; une entrée peut rester sans affectation.|Eine Funktion kann mehreren Tasten zugewiesen oder eine Eingabe unbelegt gelassen werden.|你可以将同一功能分配给多个按键，也可以让某个输入保持未分配。
+Al asignarlo a un botón, se activa al superar el umbral de gatillo configurado.|When mapped to a button, it activates above the configured trigger threshold.|Affectée à un bouton, elle s’active au-delà du seuil de gâchette défini.|Bei Tastenzuweisung wird die Eingabe oberhalb des eingestellten Trigger-Schwellenwerts aktiviert.|分配给按键后，当超过配置的扳机阈值时触发。
+Recorrido analógico|Analog travel|Course analogique|Analoger Weg|模拟行程
+Gatillos|Triggers|Gâchettes|Trigger|扳机
+Ajusta dónde empieza el recorrido y cuándo se convierte en una pulsación de botón.|Set where travel begins and when it becomes a button press.|Réglez le début de course et le seuil de déclenchement d’un bouton.|Beginn des Wegs und Auslöseschwelle für eine Taste einstellen.|调整行程的起点以及何时转换为按键按下。
+Zona muerta de gatillos|Trigger deadzone|Zone morte des gâchettes|Trigger-Totzone|扳机死区
+Umbral para botones reasignados|Remapped button threshold|Seuil des boutons réaffectés|Schwelle für neu belegte Tasten|重映射按键阈值
+Intercambiar gatillos izquierdo y derecho|Swap left and right triggers|Inverser les gâchettes gauche et droite|Linken und rechten Trigger tauschen|交换左右扳机
+Intercambiar sticks izquierdo y derecho|Swap left and right sticks|Inverser les sticks gauche et droit|Linken und rechten Stick tauschen|交换左右摇杆
+Stick izquierdo|Left stick|Stick gauche|Linker Stick|左摇杆
+Stick derecho|Right stick|Stick droit|Rechter Stick|右摇杆
+La zona muerta elimina movimientos involuntarios cerca del centro.|The deadzone removes unintended movement near the center.|La zone morte supprime les mouvements involontaires près du centre.|Die Totzone verhindert unbeabsichtigte Bewegungen nahe der Mitte.|死区可消除中心附近的意外移动。
+Zona muerta|Deadzone|Zone morte|Totzone|死区
+Sensibilidad|Sensitivity|Sensibilité|Empfindlichkeit|灵敏度
+Invertir eje horizontal|Invert horizontal axis|Inverser l’axe horizontal|Horizontale Achse invertieren|反转水平轴
+Invertir eje vertical|Invert vertical axis|Inverser l’axe vertical|Vertikale Achse invertieren|反转垂直轴
+Respuesta háptica|Haptic feedback|Retour haptique|Haptisches Feedback|触觉反馈
+Ajusta por separado los dos motores del Stadia. Las pruebas se detienen automáticamente.|Adjust each Stadia motor separately. Tests stop automatically.|Réglez chaque moteur séparément. Les tests s’arrêtent automatiquement.|Beide Stadia-Motoren getrennt einstellen. Tests stoppen automatisch.|分别调整 Stadia 的两个马达。测试会自动停止。
+Motor izquierdo|Left motor|Moteur gauche|Linker Motor|左马达
+Motor derecho|Right motor|Moteur droit|Rechter Motor|右马达
+Motor fuerte|Strong motor|Moteur puissant|Starker Motor|强力马达
+Motor suave|Light motor|Moteur léger|Leichter Motor|轻柔马达
+Intensidad|Intensity|Intensité|Intensität|强度
+Probar motor izquierdo|Test left motor|Tester le moteur gauche|Linken Motor testen|测试左马达
+Probar motor derecho|Test right motor|Tester le moteur droit|Rechten Motor testen|测试右马达
+Probar ambos motores|Test both motors|Tester les deux moteurs|Beide Motoren testen|测试两个马达
+Detener vibración|Stop vibration|Arrêter la vibration|Vibration stoppen|停止振动
+Conecta el mando para probar la vibración.|Connect the controller to test vibration.|Connectez la manette pour tester la vibration.|Controller verbinden, um Vibration zu testen.|连接手柄以测试振动。
+El canal Bluetooth no está disponible. Reconecta el mando.|Bluetooth channel unavailable. Reconnect the controller.|Canal Bluetooth indisponible. Reconnectez la manette.|Bluetooth-Kanal nicht verfügbar. Controller erneut verbinden.|蓝牙通道不可用。请重新连接手柄。
+El último envío no se completó. Reconecta el mando y vuelve a probar.|The last write failed. Reconnect and try again.|Le dernier envoi a échoué. Reconnectez la manette et réessayez.|Letztes Senden fehlgeschlagen. Erneut verbinden und testen.|上次发送未完成。请重新连接手柄后重试。
+Canal de vibración disponible · |Vibration channel available · |Canal de vibration disponible · |Vibrationskanal verfügbar · |振动通道可用 · 
+ envíos confirmados · | confirmed writes · | envois confirmés · | bestätigte Übertragungen · | 次发送已确认 · 
+ paradas.| stops.| arrêts.| Stopps.| 次停止。
+Guarda tus ajustes, duplica un perfil y compártelo en un archivo JSON.|Save your settings, duplicate a profile and share it as JSON.|Enregistrez vos réglages, dupliquez un profil et partagez-le en JSON.|Einstellungen speichern, Profile duplizieren und als JSON teilen.|保存你的设置，复制配置并以 JSON 文件分享。
++ Nuevo perfil|+ New profile|+ Nouveau profil|+ Neues Profil|+ 新建配置
+Importar perfil|Import profile|Importer un profil|Profil importieren|导入配置
+Perfil seleccionado|Selected profile|Profil sélectionné|Ausgewähltes Profil|选中的配置
+Nombre|Name|Nom|Name|名称
+Los cambios del perfil se guardan con Guardar y aplicar.|Use Save and apply to save profile changes.|Utilisez Enregistrer et appliquer pour sauvegarder le profil.|Profiländerungen mit Speichern und anwenden speichern.|使用“保存并应用”保存配置更改。
+Duplicar|Duplicate|Dupliquer|Duplizieren|复制
+Exportar JSON|Export JSON|Exporter en JSON|JSON exportieren|导出 JSON
+Eliminar perfil|Delete profile|Supprimer le profil|Profil löschen|删除配置
+Cada perfil incluye botones, sticks, gatillos y vibración.|Each profile includes buttons, sticks, triggers and vibration.|Chaque profil comprend boutons, sticks, gâchettes et vibration.|Jedes Profil umfasst Tasten, Sticks, Trigger und Vibration.|每个配置包含按键、摇杆、扳机和振动设置。
+Perfil|Profile|Profil|Profil|配置
+Perfil activo|Active profile|Profil actif|Aktives Profil|当前配置
+Atajos|Shortcuts|Raccourcis|Tastenkürzel|快捷键
+Voz y accesos rápidos|Voice and shortcuts|Voix et raccourcis|Sprachchat und Tastenkürzel|语音与快捷操作
+Elige la misma tecla en StadiaLink y en el juego o en los atajos de Discord. Guarda y aplica para activarla.|Choose the same key in StadiaLink and in your game or Discord keybinds. Save and apply to enable it.|Choisissez la même touche dans StadiaLink et dans le jeu ou Discord. Enregistrez et appliquez pour l’activer.|Dieselbe Taste in StadiaLink und im Spiel oder Discord einstellen. Zum Aktivieren speichern und anwenden.|在 StadiaLink 与游戏或 Discord 中设置相同的按键。保存并应用以启用。
+Pulsar para hablar · Asistente|Push to talk · Assistant|Appuyer pour parler · Assistant|Push-to-Talk · Assistent|按住说话 · 助手
+Silenciar / activar micrófono · Captura|Toggle microphone mute · Capture|Activer / couper le micro · Capture|Mikrofon stummschalten · Aufnahme|麦克风静音 / 取消静音 · 截图
+Atajo adicional · Stadia|Additional shortcut · Stadia|Raccourci supplémentaire · Stadia|Zusätzliches Tastenkürzel · Stadia|额外快捷键 · Stadia
+Preferencias|Preferences|Préférences|Einstellungen|首选项
+Inicio y avisos|Startup and notifications|Démarrage et notifications|Start und Benachrichtigungen|启动与通知
+Abrir StadiaLink al iniciar Windows, en la bandeja|Start StadiaLink with Windows, in the tray|Démarrer StadiaLink avec Windows, dans la zone de notification|StadiaLink mit Windows im Infobereich starten|开机时在系统托盘启动 StadiaLink
+Avisos de conexión y batería|Connection and battery notifications|Notifications de connexion et de batterie|Verbindungs- und Akkubenachrichtigungen|连接与电池通知
+Batería baja: 15 % o menos. Nivel máximo: 100 %.|Low battery: 15% or less. Maximum level: 100%.|Batterie faible : 15 % ou moins. Niveau maximal : 100 %.|Niedriger Akku: 15 % oder weniger. Höchststand: 100 %.|低电量：15 % 或以下。满电：100 %。
+Conexión|Connection|Connexion|Verbindung|连接
+Tu dispositivo|Your device|Votre appareil|Dein Gerät|你的设备
+Enciende el Stadia y emparéjalo desde los ajustes Bluetooth de Windows.|Turn on Stadia and pair it in Windows Bluetooth settings.|Allumez Stadia et associez-la dans les paramètres Bluetooth de Windows.|Stadia einschalten und in den Windows-Bluetooth-Einstellungen koppeln.|打开 Stadia 并在 Windows 蓝牙设置中配对。
+Mando detectado. Instala el controlador incluido para activar la configuración.|Controller detected. Install the included driver to enable settings.|Manette détectée. Installez le pilote inclus pour activer les réglages.|Controller erkannt. Mitgelieferten Treiber installieren, um Einstellungen zu aktivieren.|检测到手柄。安装随附的驱动程序以启用设置。
+Mando detectado · |Controller detected · |Manette détectée · |Controller erkannt · |检测到手柄 · 
+ · Configuración compatible.| · Settings supported.| · Réglages compatibles.| · Einstellungen unterstützt.| · 支持设置。
+Abrir ajustes Bluetooth|Open Bluetooth settings|Ouvrir les paramètres Bluetooth|Bluetooth-Einstellungen öffnen|打开蓝牙设置
+Volver a detectar|Scan again|Rechercher à nouveau|Erneut suchen|重新检测
+Reparar controlador|Repair driver|Réparer le pilote|Treiber reparieren|修复驱动程序
+Archivos|Files|Fichiers|Dateien|文件
+Los perfiles se guardan en esta cuenta de Windows.|Profiles are stored in this Windows account.|Les profils sont enregistrés dans ce compte Windows.|Profile werden in diesem Windows-Konto gespeichert.|配置保存在此 Windows 账户中。
+Abrir carpeta de perfiles|Open profiles folder|Ouvrir le dossier des profils|Profilordner öffnen|打开配置文件夹
+Configura esta misma combinación en el juego o en Discord.|Set this same key combination in your game or Discord.|Définissez cette combinaison dans le jeu ou Discord.|Diese Tastenkombination im Spiel oder Discord einstellen.|在游戏或 Discord 中设置相同的组合键。
+Mantener la tecla mientras pulso el botón|Hold the key while pressing the button|Maintenir la touche pendant l’appui sur le bouton|Taste während des Tastendrucks gedrückt halten|按下按键时保持该键
+Marcado: pulsar para hablar. Desmarcado: atajo para alternar el silencio del micrófono o cualquier otra acción.|Checked: push to talk. Unchecked: shortcut to toggle microphone mute or another action.|Coché : appuyer pour parler. Décoché : raccourci pour couper le micro ou une autre action.|Aktiviert: Push-to-Talk. Deaktiviert: Tastenkürzel für Mikrofonstummschaltung oder andere Aktionen.|勾选：按住说话。未勾选：用于切换麦克风静音或其他操作的快捷键。
+Actualizar borrador|Update draft|Mettre à jour le brouillon|Entwurf aktualisieren|更新草稿
+Configurar atajo|Configure shortcut|Configurer le raccourci|Tastenkürzel konfigurieren|配置快捷键
+Opciones|Options|Options|Optionen|选项
+Menú|Menu|Menu|Menü|菜单
+Captura|Capture|Capture|Aufnahme|截图
+Asistente|Assistant|Assistant|Assistent|助手
+Cruceta|D-pad|Croix directionnelle|Steuerkreuz|十字键
+Sin asignar|Unmapped|Non affecté|Nicht belegt|未分配
+LS · pulsación|LS · press|LS · appui|LS · Druck|LS · 按下
+RS · pulsación|RS · press|RS · appui|RS · Druck|RS · 按下
+Xbox · guía|Xbox · guide|Xbox · guide|Xbox · Guide|Xbox · 导航键
+Control del mando|Gamepad control|Commande de manette|Controller-Steuerung|手柄控制
+Subir volumen|Volume up|Augmenter le volume|Lautstärke erhöhen|提高音量
+Bajar volumen|Volume down|Baisser le volume|Lautstärke senken|降低音量
+Silenciar audio|Mute audio|Couper le son|Ton stummschalten|静音
+Reproducir / pausar|Play / pause|Lecture / pause|Wiedergabe / Pause|播放 / 暂停
+Pista siguiente|Next track|Piste suivante|Nächster Titel|下一曲
+Pista anterior|Previous track|Piste précédente|Vorheriger Titel|上一曲
+Recorte de pantalla|Screen snip|Capture d’écran|Bildschirmausschnitt|屏幕截图
+Mostrar escritorio|Show desktop|Afficher le bureau|Desktop anzeigen|显示桌面
+Cambiar de ventana|Switch window|Changer de fenêtre|Fenster wechseln|切换窗口
+Atrás|Back|Retour|Zurück|后退
+Adelante|Forward|Suivant|Vorwärts|前进
+Tecla mantenida / pulsar para hablar|Held key / push to talk|Touche maintenue / appuyer pour parler|Gehaltene Taste / Push-to-Talk|按住按键 / 按住说话
+Atajo al pulsar|Shortcut on press|Raccourci à l’appui|Tastenkürzel beim Drücken|按下时触发快捷键
+Espacio|Space|Espace|Leertaste|空格
+Retroceso|Backspace|Retour arrière|Rücktaste|退格
+Abrir StadiaLink|Open StadiaLink|Ouvrir StadiaLink|StadiaLink öffnen|打开 StadiaLink
+Salir|Quit|Quitter|Beenden|退出
+Mando desconectado|Controller disconnected|Manette déconnectée|Controller getrennt|手柄已断开
+StadiaLink · sin mando|StadiaLink · no controller|StadiaLink · aucune manette|StadiaLink · kein Controller|StadiaLink · 无手柄
+StadiaLink · batería no disponible|StadiaLink · battery unavailable|StadiaLink · batterie indisponible|StadiaLink · Akku nicht verfügbar|StadiaLink · 电池不可用
+Stadia conectado|Stadia connected|Stadia connecté|Stadia verbunden|Stadia 已连接
+Stadia desconectado|Stadia disconnected|Stadia déconnecté|Stadia getrennt|Stadia 已断开
+El mando está listo para usar.|The controller is ready to use.|La manette est prête à l’emploi.|Der Controller ist einsatzbereit.|手柄已就绪。
+Se ha perdido la conexión con el mando.|The controller connection was lost.|La connexion avec la manette a été perdue.|Die Verbindung zum Controller wurde unterbrochen.|与手柄的连接已断开。
+Batería baja|Low battery|Batterie faible|Niedriger Akkustand|电池电量低
+ % de batería. Conecta el mando por USB para cargarlo.|% battery. Connect the controller via USB to charge.| % de batterie. Branchez la manette en USB pour la charger.| % Akku. Controller zum Laden per USB verbinden.| % 电量。请通过 USB 连接手柄充电。
+Batería al 100 %|Battery at 100%|Batterie à 100 %|Akku bei 100 %|电池电量 100 %
+El mando ha alcanzado el nivel máximo de batería.|The controller battery has reached its maximum level.|La batterie de la manette a atteint son niveau maximal.|Der Controller-Akku hat seinen Höchststand erreicht.|手柄电池已充满。
+Cambios descartados.|Changes discarded.|Modifications annulées.|Änderungen verworfen.|更改已丢弃。
+Cambios pendientes · Guarda para aplicarlos al mando.|Pending changes · Save to apply them.|Modifications en attente · Enregistrez pour les appliquer.|Ausstehende Änderungen · Zum Anwenden speichern.|待应用的更改 · 保存后应用到手柄。
+Perfil abierto. Pulsa Guardar y aplicar para activarlo en el mando.|Profile opened. Choose Save and apply to activate it.|Profil ouvert. Enregistrez et appliquez pour l’activer.|Profil geöffnet. Zum Aktivieren speichern und anwenden.|配置已打开。点击“保存并应用”以在手柄上启用。
+Perfil guardado y aplicado.|Profile saved and applied.|Profil enregistré et appliqué.|Profil gespeichert und angewendet.|配置已保存并应用。
+Perfil guardado. Se aplicará cuando conectes el mando con StadiaLink abierto.|Profile saved. It will apply when the controller connects with StadiaLink open.|Profil enregistré. Il sera appliqué à la connexion de la manette avec StadiaLink ouvert.|Profil gespeichert. Wird beim Verbinden mit geöffnetem StadiaLink angewendet.|配置已保存。连接手柄并打开 StadiaLink 时将自动应用。
+Aplicado al mando|Applied to controller|Appliqué à la manette|Auf Controller angewendet|已应用到手柄
+Guardado · pendiente de conexión|Saved · waiting for connection|Enregistré · connexion attendue|Gespeichert · Verbindung ausstehend|已保存 · 等待连接
+Prueba enviada. Ajustes sin guardar.|Test sent. Settings not saved.|Test envoyé. Réglages non enregistrés.|Test gesendet. Einstellungen nicht gespeichert.|测试已发送。设置未保存。
+Orden de parada enviada.|Stop command sent.|Commande d’arrêt envoyée.|Stoppbefehl gesendet.|已发送停止命令。
+Stadia detectado. Listo para configurar.|Stadia detected. Ready to configure.|Stadia détecté. Prêt à configurer.|Stadia erkannt. Bereit zur Konfiguration.|检测到 Stadia。可以开始配置。
+Perfil aplicado.|Profile applied.|Profil appliqué.|Profil angewendet.|配置已应用。
+Perfil exportado.|Profile exported.|Profil exporté.|Profil exportiert.|配置已导出。
+Perfil creado. Guárdalo y aplícalo cuando esté listo.|Profile created. Save and apply when ready.|Profil créé. Enregistrez et appliquez quand il est prêt.|Profil erstellt. Nach Fertigstellung speichern und anwenden.|配置已创建。准备好后保存并应用。
+Ya existe un perfil con ese nombre.|A profile with that name already exists.|Un profil porte déjà ce nom.|Ein Profil mit diesem Namen existiert bereits.|已存在同名配置。
+Instala el controlador incluido para configurar el mando.|Install the included driver to configure the controller.|Installez le pilote inclus pour configurer la manette.|Mitgelieferten Treiber zur Controller-Konfiguration installieren.|安装随附的驱动程序以配置手柄。
+Instala el controlador incluido para usar las pruebas.|Install the included driver to use tests.|Installez le pilote inclus pour utiliser les tests.|Mitgelieferten Treiber für Tests installieren.|安装随附的驱动程序以使用测试功能。
+Actualiza el controlador incluido para probar ajustes sin guardarlos.|Update the included driver to preview unsaved settings.|Mettez à jour le pilote pour tester les réglages non enregistrés.|Mitgelieferten Treiber für ungespeicherte Tests aktualisieren.|更新随附的驱动程序以预览未保存的设置。
+Versión|Version|Version|Version|版本
+Nuevo perfil|New profile|Nouveau profil|Neues Profil|新建配置
+Copia de perfil|Profile copy|Copie de profil|Profilkopie|配置副本
+ · copia| · copy| · copie| · Kopie| · 副本
+¿Eliminar el perfil «|Delete profile «|Supprimer le profil «|Profil löschen: «|删除配置“
+La biblioteca admite hasta 100 perfiles.|The library supports up to 100 profiles.|La bibliothèque accepte jusqu’à 100 profils.|Die Bibliothek unterstützt bis zu 100 Profile.|配置库最多支持 100 个配置。
+No se pudo cargar la biblioteca: |Could not load the library: |Impossible de charger la bibliothèque : |Bibliothek konnte nicht geladen werden: |无法加载配置库：
+Acción no válida.|Invalid action.|Action non valide.|Ungültige Aktion.|无效操作。
+Tecla no válida.|Invalid key.|Touche non valide.|Ungültige Taste.|无效按键。
+El perfil contiene valores no válidos.|The profile contains invalid values.|Le profil contient des valeurs non valides.|Das Profil enthält ungültige Werte.|配置包含无效值。
+Perfil vacío.|Empty profile.|Profil vide.|Leeres Profil.|空配置。
+Biblioteca no válida.|Invalid library.|Bibliothèque non valide.|Ungültige Bibliothek.|配置库无效。
+Hay nombres de perfil duplicados.|Duplicate profile names.|Noms de profils en double.|Doppelte Profilnamen.|存在重复的配置名称。
+La biblioteca de perfiles es demasiado grande.|The profile library is too large.|La bibliothèque de profils est trop volumineuse.|Die Profilbibliothek ist zu groß.|配置库过大。
+El archivo de perfil es demasiado grande.|The profile file is too large.|Le fichier de profil est trop volumineux.|Die Profildatei ist zu groß.|配置文件过大。
+La acción de Windows requiere una entrada sin asignación Xbox y una tecla válida.|A Windows action requires an input without an Xbox mapping and a valid key.|Une action Windows nécessite une entrée sans affectation Xbox et une touche valide.|Eine Windows-Aktion benötigt eine Eingabe ohne Xbox-Belegung und eine gültige Taste.|Windows 操作需要一个未分配 Xbox 映射的输入和一个有效按键。
+El controlador no ha confirmado la configuración.|The driver did not confirm the settings.|Le pilote n’a pas confirmé les réglages.|Der Treiber hat die Einstellungen nicht bestätigt.|驱动程序未确认设置。
+Actualiza el controlador para configurar el mando.|Update the driver to configure the controller.|Mettez à jour le pilote pour configurer la manette.|Treiber zur Konfiguration des Controllers aktualisieren.|更新驱动程序以配置手柄。
+Respuesta de configuración no válida.|Invalid configuration response.|Réponse de configuration non valide.|Ungültige Konfigurationsantwort.|设置响应无效。
+Archivo demasiado grande.|File too large.|Fichier trop volumineux.|Datei zu groß.|文件过大。
+Windows no ha aceptado el atajo.|Windows did not accept the shortcut.|Windows n’a pas accepté le raccourci.|Windows hat das Tastenkürzel nicht akzeptiert.|Windows 未接受该快捷键。
+Abre el instalador de StadiaLink para instalar el controlador.|Open the StadiaLink installer to install the driver.|Ouvrez l’installateur de StadiaLink pour installer le pilote.|Öffnen Sie das StadiaLink-Installationsprogramm, um den Treiber zu installieren.|打开 StadiaLink 安装程序以安装驱动程序。
+Controlador instalado. Si Windows lo pide, reconecta el mando o reinicia el equipo.|Driver installed. Reconnect or restart if Windows requests it.|Pilote installé. Reconnectez la manette ou redémarrez si Windows le demande.|Treiber installiert. Bei Aufforderung von Windows erneut verbinden oder neu starten.|驱动程序已安装。如果 Windows 提示，请重新连接手柄或重启电脑。
+Todo preparado para instalar.|Ready to install.|Prêt à installer.|Bereit zur Installation.|一切就绪，可以安装。
+Instalar StadiaLink|Install StadiaLink|Installer StadiaLink|StadiaLink installieren|安装 StadiaLink
+Desinstalar StadiaLink|Uninstall StadiaLink|Désinstaller StadiaLink|StadiaLink deinstallieren|卸载 StadiaLink
+Retirar también el controlador del mando|Also remove the controller driver|Supprimer aussi le pilote de la manette|Controller-Treiber ebenfalls entfernen|同时移除手柄驱动程序
+Retira la aplicación de esta cuenta de Windows. Tus perfiles se conservarán.|Remove the app from this Windows account. Your profiles will be kept.|Supprimez l’application de ce compte Windows. Vos profils seront conservés.|App aus diesem Windows-Konto entfernen. Profile bleiben erhalten.|从此 Windows 账户中移除应用。你的配置将被保留。
+Aplicación y controlador para Windows 11 x64.|App and driver for Windows 11 x64.|Application et pilote pour Windows 11 x64.|App und Treiber für Windows 11 x64.|适用于 Windows 11 x64 的应用和驱动程序。
+Desinstalación|Uninstall|Désinstallation|Deinstallation|卸载
+Incluye|Includes|Comprend|Enthalten|包含
+Se eliminarán StadiaLink y su acceso del menú Inicio.|StadiaLink and its Start menu shortcut will be removed.|StadiaLink et son raccourci du menu Démarrer seront supprimés.|StadiaLink und die Startmenü-Verknüpfung werden entfernt.|将删除 StadiaLink 及其开始菜单快捷方式。
+Retirar el controlador afecta a todos los usuarios del equipo y requiere permiso de administrador.|Removing the driver affects all users and requires administrator permission.|La suppression du pilote concerne tous les utilisateurs et nécessite des droits administrateur.|Das Entfernen des Treibers betrifft alle Benutzer und erfordert Administratorrechte.|移除驱动程序会影响电脑上的所有用户，需要管理员权限。
+✓  Detección automática por Bluetooth y USB|✓  Automatic Bluetooth and USB detection|✓  Détection automatique Bluetooth et USB|✓  Automatische Bluetooth- und USB-Erkennung|✓  蓝牙和 USB 自动检测
+✓  Botones, sticks, gatillos y vibración|✓  Buttons, sticks, triggers and vibration|✓  Boutons, sticks, gâchettes et vibration|✓  Tasten, Sticks, Trigger und Vibration|✓  按键、摇杆、扳机和振动
+✓  Perfiles y acciones de Windows|✓  Profiles and Windows actions|✓  Profils et actions Windows|✓  Profile und Windows-Aktionen|✓  配置和 Windows 操作
+✓  Instalación sin descargas|✓  Installation without downloads|✓  Installation sans téléchargement|✓  Installation ohne Downloads|✓  无需下载即可安装
+Los ajustes Bluetooth de Windows no se modificarán.|Windows Bluetooth settings will stay unchanged.|Les paramètres Bluetooth de Windows seront conservés.|Windows-Bluetooth-Einstellungen bleiben unverändert.|Windows 蓝牙设置不会被修改。
+Windows 11 · x64. Windows pedirá permiso de administrador para instalar el controlador y su certificado local.|Windows 11 · x64. Administrator permission is required to install the driver and its local certificate.|Windows 11 · x64. Des droits administrateur sont nécessaires pour installer le pilote et son certificat local.|Windows 11 · x64. Für Treiber und lokales Zertifikat werden Administratorrechte benötigt.|Windows 11 · x64。安装驱动程序及其本地证书时 Windows 将请求管理员权限。
+Licencia GPLv3|GPLv3 license|Licence GPLv3|GPLv3-Lizenz|GPLv3 许可证
+Desinstalar|Uninstall|Désinstaller|Deinstallieren|卸载
+Reintentar|Retry|Réessayer|Erneut versuchen|重试
+Cerrar|Close|Fermer|Schließen|关闭
+Retirando StadiaLink…|Removing StadiaLink…|Suppression de StadiaLink…|StadiaLink wird entfernt…|正在移除 StadiaLink…
+Retirando el controlador…|Removing the driver…|Suppression du pilote…|Treiber wird entfernt…|正在移除驱动程序…
+Aplicación desinstalada. Tus perfiles se han conservado.|App uninstalled. Your profiles have been kept.|Application désinstallée. Vos profils ont été conservés.|App deinstalliert. Profile wurden beibehalten.|应用已卸载。你的配置已保留。
+Preparando la aplicación…|Preparing the app…|Préparation de l’application…|App wird vorbereitet…|正在准备应用…
+Instalando el controlador. Acepta el permiso de Windows…|Installing the driver. Accept the Windows permission prompt…|Installation du pilote. Acceptez l’autorisation Windows…|Treiber wird installiert. Windows-Berechtigung bestätigen…|正在安装驱动程序。请接受 Windows 权限提示…
+Creando el acceso del menú Inicio…|Creating Start menu shortcut…|Création du raccourci du menu Démarrer…|Startmenü-Verknüpfung wird erstellt…|正在创建开始菜单快捷方式…
+Instalado. Si el mando no aparece, reconéctalo o reinicia Windows.|Installed. If the controller does not appear, reconnect it or restart Windows.|Installé. Si la manette n’apparaît pas, reconnectez-la ou redémarrez Windows.|Installiert. Falls der Controller fehlt, erneut verbinden oder Windows neu starten.|安装完成。如果手柄未出现，请重新连接或重启 Windows。
+Instalado. Enciende tu Stadia y abre StadiaLink.|Installed. Turn on Stadia and open StadiaLink.|Installé. Allumez votre Stadia et ouvrez StadiaLink.|Installiert. Stadia einschalten und StadiaLink öffnen.|安装完成。打开你的 Stadia 并启动 StadiaLink。
+Se necesita Windows x64.|Windows x64 is required.|Windows x64 est nécessaire.|Windows x64 ist erforderlich.|需要 Windows x64。
+Se necesita Windows 11.|Windows 11 is required.|Windows 11 est nécessaire.|Windows 11 ist erforderlich.|需要 Windows 11。
+Cierra StadiaLink antes de continuar.|Close StadiaLink before continuing.|Fermez StadiaLink avant de continuer.|StadiaLink vor dem Fortfahren schließen.|继续前请关闭 StadiaLink。
+La aplicación ya no está instalada.|The app is no longer installed.|L’application n’est plus installée.|Die App ist nicht mehr installiert.|应用已不再安装。
+ · Cargando| · Charging| · En charge| · Wird geladen| · 充电中
+ · Carga completa| · Fully charged| · Charge complète| · Vollständig geladen| · 充电完成
+Sin zona muerta|No deadzone|Sans zone morte|Ohne Totzone|无死区
+○ Entrada física   ● Salida configurada|○ Physical input   ● Configured output|○ Entrée physique   ● Sortie configurée|○ Physische Eingabe   ● Konfigurierte Ausgabe|○ 物理输入   ● 配置输出
+Iniciar con Windows|Start with Windows|Démarrer avec Windows|Mit Windows starten|开机启动
+Umbral|Threshold|Seuil|Schwelle|阈值
+Inicio con Windows activado|Windows startup enabled|Démarrage Windows activé|Windows-Autostart aktiviert|已启用开机启动
+Inicio con Windows desactivado|Windows startup disabled|Démarrage Windows désactivé|Windows-Autostart deaktiviert|已禁用开机启动
+Entrada|Input|Entrée|Eingabe|输入
+Salida|Output|Sortie|Ausgabe|输出
+Listo|Ready|Prêt|Bereit|就绪
+Ajustes|Settings|Paramètres|Einstellungen|设置
+Vibración continua|Continuous vibration|Vibration continue|Dauervibration|持续振动
+Vibración detenida|Vibration stopped|Vibration arrêtée|Vibration beendet|振动已停止
+Tiempo de respuesta|Response timing|Temps de réponse|Reaktionszeit|响应时间
+Tiempos de la aplicación|Application timing|Temps de l’application|Anwendungszeiten|应用耗时
+Medir durante 6 s|Measure for 6 s|Mesurer pendant 6 s|6 s lang messen|测量 6 秒
+Abrir informe|Open report|Ouvrir le rapport|Bericht öffnen|打开报告
+Midiendo…|Measuring…|Mesure…|Messung…|正在测量…
+Estándar|Standard|Standard|Standard|标准
+Sin guardar|Unsaved|Non enregistré|Nicht gespeichert|未保存
+Conectado por|Connected via|Connecté via|Verbunden über|连接方式：
+Conecta el mando para medir.|Connect the controller to measure.|Connectez la manette pour mesurer.|Controller zum Messen verbinden.|连接手柄以进行测量。
+No hay muestras suficientes.|Not enough samples.|Pas assez d’échantillons.|Nicht genügend Messwerte.|样本不足。
+StadiaLink ya está abierto.|StadiaLink is already open.|StadiaLink est déjà ouvert.|StadiaLink ist bereits geöffnet.|StadiaLink 已在运行。
+Se produjo un error. Detalles en|An error occurred. Details in|Une erreur est survenue. Détails dans|Ein Fehler ist aufgetreten. Details unter|发生错误。详情请见
+Registro:|Log:|Journal :|Protokoll:|日志：
+Perfil StadiaLink (*.json)|StadiaLink profile (*.json)|Profil StadiaLink (*.json)|StadiaLink-Profil (*.json)|StadiaLink 配置 (*.json)
+No se pudo guardar el inicio con Windows.|Could not save the Windows startup setting.|Impossible d’enregistrer le démarrage avec Windows.|Die Windows-Autostarteinstellung konnte nicht gespeichert werden.|无法保存开机启动设置。
+No se encuentra el paquete de instalación.|The installation package was not found.|Le paquet d’installation est introuvable.|Das Installationspaket wurde nicht gefunden.|找不到安装包。
+El paquete de instalación está dañado.|The installation package is damaged.|Le paquet d’installation est endommagé.|Das Installationspaket ist beschädigt.|安装包已损坏。
+Ruta no válida en el instalador.|Invalid path in the installer.|Chemin non valide dans l’installateur.|Ungültiger Pfad im Installationsprogramm.|安装程序中的路径无效。
+Ruta de desinstalación no válida.|Invalid uninstall path.|Chemin de désinstallation non valide.|Ungültiger Deinstallationspfad.|卸载路径无效。
+Configuración nativa del mando Stadia|Native Stadia controller settings|Réglages natifs de la manette Stadia|Native Stadia-Controller-Einstellungen|Stadia 手柄原生设置
+Configura tu Stadia en Windows|Configure your Stadia on Windows|Configurez votre Stadia sous Windows|Stadia unter Windows konfigurieren|在 Windows 上配置你的 Stadia
+Windows no pudo completar la instalación del controlador. Consulta el registro en|Windows could not complete the driver installation. See the log in|Windows n’a pas pu terminer l’installation du pilote. Consultez le journal dans|Windows konnte die Treiberinstallation nicht abschließen. Protokoll unter|Windows 无法完成驱动程序安装。请查看日志：
+HID query|HID query|Requête HID|HID-Abfrage|HID 查询
+Query interval|Query interval|Intervalle des requêtes|Abfrageintervall|查询间隔
+Latest query to UI frame|Latest query to UI frame|Dernière requête à l’image de l’interface|Letzte Abfrage bis zum UI-Frame|最近查询到 UI 帧
+Render callbacks/s=|Render callbacks/s=|Rappels de rendu/s=|Render-Aufrufe/s=|渲染回调/秒=
+HID queries/s=|HID queries/s=|Requêtes HID/s=|HID-Abfragen/s=|HID 查询/秒=
+Queries can return cached input. These measurements exclude physical actuation, radio transport, game polling and display latency; they cannot establish end-to-end latency.|Queries can return cached input. These measurements exclude physical actuation, radio transport, game polling and display latency; they cannot establish end-to-end latency.|Les requêtes peuvent renvoyer des données en cache. Ces mesures excluent l’action physique, le transport radio, les requêtes du jeu et la latence de l’écran ; elles ne mesurent pas la latence de bout en bout.|Abfragen können zwischengespeicherte Eingaben liefern. Diese Messungen schließen Betätigung, Funkübertragung, Spielabfragen und Bildschirmlatenz aus; sie messen keine Ende-zu-Ende-Latenz.|查询可能返回缓存的输入。这些测量不包括物理操作、无线传输、游戏轮询和显示延迟；它们无法确定端到端延迟。
+No se pudo completar la operación.|The operation could not be completed.|L’opération n’a pas pu être terminée.|Der Vorgang konnte nicht abgeschlossen werden.|操作无法完成。
+Rendimiento|Performance|Performances|Leistung|性能
+HID query duration|HID query duration|Durée des requêtes HID|Dauer der HID-Abfragen|HID 查询时长
+Query intervals|Query intervals|Intervalles des requêtes|Abfrageintervalle|查询间隔
+: no samples|: no samples| : aucun échantillon|: keine Messwerte|：无样本
+ (ms): median=| (ms): median=| (ms) : médiane=| (ms): Median=| (毫秒)：中位数=
+WPF tier=|WPF tier=|Niveau WPF=|WPF-Stufe=|WPF 级别=
+Stadia Controller|Stadia Controller|Manette Stadia|Stadia-Controller|Stadia 手柄
+Ganancia del juego|Game vibration gain|Gain de vibration du jeu|Vibrationsverstärkung im Spiel|游戏振动增益
+Potencia de prueba|Test intensity|Intensité du test|Testintensität|测试强度
+Actualiza el controlador para ampliar la vibración.|Update the driver to amplify vibration.|Mettez à jour le pilote pour amplifier la vibration.|Aktualisieren Sie den Treiber, um die Vibration zu verstärken.|更新驱动程序以增强振动。
+Prueba enviada.|Test sent.|Test envoyé.|Test gesendet.|测试已发送。
+Señal de prueba|Test signal|Signal de test|Testsignal|测试信号
+Actualizaciones|Updates|Mises à jour|Updates|更新
+Buscar actualizaciones|Check for updates|Rechercher des mises à jour|Nach Updates suchen|检查更新
+Buscando actualizaciones…|Checking for updates…|Recherche de mises à jour…|Updates werden gesucht…|正在检查更新…
+La aplicación está actualizada.|The app is up to date.|L’application est à jour.|Die App ist aktuell.|应用已是最新版本。
+Nueva versión disponible:|New version available:|Nouvelle version disponible :|Neue Version verfügbar:|有新版本可用：
+Actualización disponible|Update available|Mise à jour disponible|Update verfügbar|有可用更新
+No se pudieron comprobar las actualizaciones.|Could not check for updates.|Impossible de rechercher les mises à jour.|Updates konnten nicht geprüft werden.|无法检查更新。
+Ver descargas en GitHub|View downloads on GitHub|Voir les téléchargements sur GitHub|Downloads auf GitHub anzeigen|在 GitHub 上查看下载
+Actualizar StadiaLink|Update StadiaLink|Mettre à jour StadiaLink|StadiaLink aktualisieren|更新 StadiaLink
+Actualiza la aplicación instalada y conserva tus perfiles.|Update the installed app and keep your profiles.|Mettez à jour l’application installée en conservant vos profils.|Installierte App aktualisieren und Profile behalten.|更新已安装的应用并保留你的配置。
+Aplicación y perfiles conservados. El controlador no se modifica.|App updated and profiles kept. The driver stays unchanged.|Application mise à jour et profils conservés. Le pilote reste inchangé.|App aktualisiert und Profile behalten. Der Treiber bleibt unverändert.|应用和配置已保留。驱动程序未更改。
+Esta actualización requiere el instalador completo.|This update requires the full installer.|Cette mise à jour nécessite l’installateur complet.|Für dieses Update ist das vollständige Installationsprogramm erforderlich.|此更新需要完整安装程序。
+Hay una versión más reciente instalada.|A newer version is already installed.|Une version plus récente est déjà installée.|Eine neuere Version ist bereits installiert.|已安装更新的版本。
+Instalador completo|Full installer|Installateur complet|Vollständiges Installationsprogramm|完整安装程序
+Actualización de la aplicación|App update|Mise à jour de l’application|App-Update|应用更新
+Salida de prueba:|Test output:|Sortie de test :|Testausgabe:|测试输出：
+»?|»?|»?|»?|”？
+Firmware|Firmware|Micrologiciel|Firmware|固件
+Firmware Bluetooth|Bluetooth firmware|Micrologiciel Bluetooth|Bluetooth-Firmware|蓝牙固件
+Instalar firmware Bluetooth|Install Bluetooth firmware|Installer le micrologiciel Bluetooth|Bluetooth-Firmware installieren|刷写蓝牙固件
+Actualiza el firmware Bluetooth del mando.|Update the controller's Bluetooth firmware.|Met à jour le micrologiciel Bluetooth de la manette.|Aktualisiert die Bluetooth-Firmware des Controllers.|更新手柄的蓝牙固件。
+Los archivos se descargan de forma automática la primera vez.|Files are downloaded automatically the first time.|Les fichiers sont téléchargés automatiquement la première fois.|Die Dateien werden beim ersten Mal automatisch heruntergeladen.|首次运行会自动下载所需文件。
+No desenchufes el mando durante el proceso.|Do not unplug the controller during the process.|Ne débranchez pas la manette pendant l'opération.|Trennen Sie den Controller während des Vorgangs nicht ab.|刷写过程中请勿断开手柄。
+Esta operación puede dejar el mando inutilizable si se interrumpe.|Interrupting this operation can leave the controller unusable.|Une interruption de cette opération peut rendre la manette inutilisable.|Eine Unterbrechung kann den Controller unbrauchbar machen.|中断此操作可能使手柄无法使用。
+Sigue los pasos para instalar el firmware.|Follow the steps to install the firmware.|Suivez les étapes pour installer le micrologiciel.|Befolgen Sie die Schritte, um die Firmware zu installieren.|按照以下步骤刷写固件。
+1. Desenchufa el mando.|1. Unplug the controller.|1. Débranchez la manette.|1. Controller abtrennen.|1. 拔下 USB 线。
+2. Mantén pulsado el botón Menú mientras conectas el USB.|2. Hold the Menu button while plugging in the USB cable.|2. Maintenez le bouton Menu en branchant le câble USB.|2. Halten Sie die Menü-Taste gedrückt, während Sie das USB-Kabel anschließen.|2. 按住菜单键（⋯）并插入 USB 线。
+La luz de estado debe permanecer apagada. Si se enciende, desenchufa y repite.|The status light must stay off. If it turns on, unplug and try again.|La lumière d'état doit rester éteinte. Si elle s'allume, débranchez et recommencez.|Die Statusleuchte muss dunkel bleiben. Leuchtet sie auf, trennen Sie das Kabel und versuchen Sie es erneut.|状态灯必须保持熄灭。如果亮起，请拔下重试。
+3. Pulsa a la vez Menú + Asistente + A + Y.|3. Press Menu + Assistant + A + Y at the same time.|3. Appuyez simultanément sur Menu + Assistant + A + Y.|3. Drücken Sie Menü + Assistent + A + Y gleichzeitig.|3. 同时按下 菜单键 + 助手键 + A + Y。
+No habrá ninguna reacción visible.|There will be no visible feedback.|Il n'y aura aucun retour visible.|Es gibt keine sichtbare Rückmeldung.|手柄不会有任何可见反应。
+Iniciar instalación|Start installation|Démarrer l'installation|Installation starten|开始刷写
+Descargando el firmware…|Downloading firmware…|Téléchargement du micrologiciel…|Firmware wird heruntergeladen…|正在下载固件…
+Verificando el archivo…|Verifying the file…|Vérification du fichier…|Datei wird überprüft…|正在校验文件…
+Esperando el modo de carga (SDP)…|Waiting for bootloader mode (SDP)…|En attente du mode de chargement (SDP)…|Warte auf den Lademodus (SDP)…|等待进入刷写模式（SDP）…
+Modo de carga detectado. Enviando el cargador…|Bootloader mode detected. Uploading loader…|Mode de chargement détecté. Envoi du chargeur…|Lademodus erkannt. Lader wird hochgeladen…|已检测到刷写模式。正在上传引导程序…
+Esperando el programador…|Waiting for flash programmer…|En attente du programmateur…|Warte auf den Flasher…|等待刷写程序…
+Instalación en curso…|Installation in progress…|Installation en cours…|Installation läuft…|正在刷写…
+Detectando el hardware…|Detecting hardware…|Détection du matériel…|Hardware wird erkannt…|正在检测硬件…
+Borrando la memoria flash…|Erasing flash memory…|Effacement de la mémoire flash…|Flash-Speicher wird gelöscht…|正在擦除闪存…
+Escribiendo el firmware…|Writing firmware…|Écriture du micrologiciel…|Firmware wird geschrieben…|正在写入固件…
+Reiniciando el mando…|Restarting the controller…|Redémarrage de la manette…|Controller wird neu gestartet…|正在重启手柄…
+Instalación completada.|Installation complete.|Installation terminée.|Installation abgeschlossen.|刷写完成。
+Empareja el mando: mantén pulsado Y y el botón Stadia 2 segundos (luz naranja) y añádelo en los ajustes Bluetooth de Windows.|Pair the controller: hold Y and the Stadia button for 2 seconds (orange light), then add it in Windows Bluetooth settings.|Associez la manette : maintenez Y et le bouton Stadia 2 secondes (lumière orange), puis ajoutez-la dans les paramètres Bluetooth de Windows.|Controller koppeln: Y und die Stadia-Taste 2 Sekunden halten (oranges Licht) und ihn dann in den Windows-Bluetooth-Einstellungen hinzufügen.|配对手柄：按住 Y + Stadia 键 2 秒（橙色灯），然后在 Windows 蓝牙设置中添加。
+Firmware actual: |Current firmware: |Micrologiciel actuel : |Aktuelle Firmware: |当前固件：
+Modo de carga|Bootloader mode|Mode de chargement|Lademodus|刷写模式
+Modo de actualización|Update mode|Mode de mise à jour|Aktualisierungsmodus|刷写程序模式
+Ya tienes el firmware Bluetooth instalado.|You already have the Bluetooth firmware installed.|Le micrologiciel Bluetooth est déjà installé.|Die Bluetooth-Firmware ist bereits installiert.|已安装蓝牙固件。
+¿Reinstalar el firmware Bluetooth? El mando ya lo tiene instalado.|Reinstall the Bluetooth firmware? The controller already has it.|Réinstaller le micrologiciel Bluetooth ? La manette l'a déjà.|Bluetooth-Firmware neu installieren? Der Controller hat sie bereits.|手柄已安装蓝牙固件。确定要重新刷写吗？
+Este mando no admite la actualización automática del firmware.|This controller does not support automatic firmware updates.|Cette manette ne prend pas en charge la mise à jour automatique du micrologiciel.|Dieser Controller unterstützt keine automatische Firmware-Aktualisierung.|此手柄不支持自动刷写固件。
+No se encontró el mando en modo de carga.|No controller found in bootloader mode.|Aucune manette trouvée en mode de chargement.|Kein Controller im Lademodus gefunden.|未检测到处于刷写模式的手柄。
+No se encontró el programador.|Flash programmer not found.|Programmateur introuvable.|Flasher nicht gefunden.|未找到刷写程序。
+La descarga del firmware falló.|Firmware download failed.|Le téléchargement du micrologiciel a échoué.|Firmware-Download fehlgeschlagen.|固件下载失败。
+El mando no respondió a tiempo.|The controller did not respond in time.|La manette n'a pas répondu à temps.|Der Controller hat nicht rechtzeitig geantwortet.|手柄响应超时。
+La comunicación con el mando se interrumpió.|Communication with the controller was interrupted.|La communication avec la manette a été interrompue.|Die Kommunikation mit dem Controller wurde unterbrochen.|与手柄的通信中断。
+El mando rechazó la operación.|The controller rejected the operation.|La manette a refusé l'opération.|Der Controller hat die Operation abgelehnt.|手柄拒绝了该操作。
+Firmware no válido: la imagen no es de un Stadia Controller.|Invalid firmware: the image is not for a Stadia Controller.|Micrologiciel non valide : l'image n'est pas pour une manette Stadia.|Ungültige Firmware: Das Bild ist nicht für einen Stadia Controller.|固件无效：镜像不属于 Stadia 手柄。
+Firmware no válido: no se pudo determinar la partición.|Invalid firmware: could not determine the partition.|Micrologiciel non valide : impossible de déterminer la partition.|Ungültige Firmware: Partition konnte nicht ermittelt werden.|固件无效：无法确定目标分区。
+MCU no compatible.|Unsupported MCU.|MCU non pris en charge.|Nicht unterstützter MCU.|不支持的 MCU。
+Memoria flash no compatible.|Unsupported flash memory.|Mémoire flash non prise en charge.|Nicht unterstützter Flash-Speicher.|不支持的闪存芯片。
+Seleccionar firmware local…|Choose local firmware…|Choisir un micrologiciel local…|Lokale Firmware auswählen…|选择本地固件文件…
+Abrir carpeta de firmware|Open firmware folder|Ouvrir le dossier du micrologiciel|Firmware-Ordner öffnen|打开固件文件夹
+Firmware Stadia (*.bin)|Stadia firmware (*.bin)|Micrologiciel Stadia (*.bin)|Stadia-Firmware (*.bin)|Stadia 固件 (*.bin)
+Firmware local: |Local firmware: |Micrologiciel local : |Lokale Firmware: |本地固件：
+No se pudo abrir el mando. Desenchúfalo, vuelve a conectarlo e inténtalo de nuevo.|Could not open the controller. Unplug it, plug it back in and try again.|Impossible d'ouvrir la manette. Débranchez-la, rebranchez-la et réessayez.|Der Controller konnte nicht geöffnet werden. Trennen Sie ihn ab, schließen Sie ihn erneut an und versuchen Sie es erneut.|无法打开手柄。请重新拔插后再试。
+Zona muerta del firmware Bluetooth|Bluetooth firmware center deadzone|Zone morte du micrologiciel Bluetooth|Mittenzone der Bluetooth-Firmware|蓝牙固件中心死区
+Los mandos con firmware Bluetooth tienen una zona muerta central de unos 5 %. Subir la sensibilidad recupera la respuesta en el centro sin perder el recorrido completo.|Controllers with Bluetooth firmware have a ~5 % center deadzone. Raising sensitivity restores the response near the center without losing full travel.|Les manettes avec micrologiciel Bluetooth ont une zone morte centrale d’environ 5 %. Augmenter la sensibilité restaure la réponse au centre sans perdre la course complète.|Controller mit Bluetooth-Firmware haben eine Mittenzone von etwa 5 %. Eine höhere Empfindlichkeit stellt die Reaktion in der Mitte wieder her, ohne den vollen Weg zu verlieren.|刷过蓝牙固件的手柄中心有约 5% 的死区。提高灵敏度可以在不损失全行程的情况下恢复中心响应。
+Aplicar sensibilidad 180 %|Apply 180 % sensitivity|Appliquer une sensibilité de 180 %|Empfindlichkeit 180 % anwenden|应用 180% 灵敏度
+Sensibilidad ajustada al 180 %. Guarda para enviarla al mando.|Sensitivity set to 180 %. Save to send it to the controller.|Sensibilité réglée à 180 %. Enregistrez pour l’envoyer à la manette.|Empfindlichkeit auf 180 % gesetzt. Speichern, um sie an den Controller zu senden.|灵敏度已设为 180%。保存后即可发送到手柄。
+Curva de respuesta|Response curve|Courbe de réponse|Antwortkurve|摇杆响应曲线
+Modifica cómo responde el stick según la desviación: lineal, inicio suave o respuesta rápida.|Changes how the stick responds to deflection: linear, slow start or fast response.|Modifie la réponse du stick selon la déviation : linéaire, départ progressif ou réponse rapide.|Ändert die Antwort des Sticks je nach Auslenkung: linear, sanfter Start oder schnelle Antwort.|根据摇杆推动幅度改变响应：线性、慢启动或快速响应。
+Lineal|Linear|Linéaire|Linear|线性
+Inicio suave|Slow start|Départ progressif|Sanfter Start|慢启动
+Respuesta rápida|Fast response|Réponse rapide|Schnelle Antwort|快速响应
+Suavizado|Smoothing|Lissage|Glättung|平滑
+Desactivado|Off|Désactivé|Aus|关闭
+Ligero|Light|Léger|Leicht|轻度
+Medio|Medium|Moyen|Mittel|中等
+Respuesta|Response|Réponse|Antwort|响应
+Diagnóstico|Diagnostics|Diagnostic|Diagnose|诊断
+Frecuencia de informes|Report rate|Fréquence des rapports|Berichtsrate|回报率
+Mide cuántos informes HID por segundo llegan del mando conectado por cable. Con el firmware de 1000 Hz el resultado ronda 950–1000 Hz; el firmware original se queda en unos 250 Hz.|Measures how many HID reports per second arrive from the wired controller. With 1000 Hz firmware expect about 950-1000 Hz; stock firmware stays near 250 Hz.|Mesure combien de rapports HID par seconde arrivent de la manette filaire. Avec le firmware 1000 Hz, comptez 950-1000 Hz ; le firmware d'origine reste vers 250 Hz.|Misst, wie viele HID-Berichte pro Sekunde vom kabelgebundenen Controller eintreffen. Mit 1000-Hz-Firmware sind etwa 950-1000 Hz zu erwarten; die Original-Firmware bleibt bei rund 250 Hz.|测量有线手柄每秒到达的 HID 报告数。1000 Hz 固件应达到 950–1000 Hz；原厂固件约 250 Hz。
+Iniciar medición (3 s)|Start measurement (3 s)|Démarrer la mesure (3 s)|Messung starten (3 s)|开始测量（3 秒）
+Durante la medición mueve los sticks o pulsa botones.|Move the sticks or press buttons during the measurement.|Bougez les sticks ou appuyez sur des boutons pendant la mesure.|Bewege die Sticks oder drücke Tasten während der Messung.|测量期间请移动摇杆或按键。
+REFERENCIA|REFERENCE|RÉFÉRENCE|REFERENZ|参考
+Cómo leer el resultado|How to read the result|Comment lire le résultat|So liest du das Ergebnis|如何解读结果
+250 Hz: firmware de fábrica.|250 Hz: stock firmware.|250 Hz : firmware d'origine.|250 Hz: Original-Firmware.|250 Hz：原厂固件。
+500 / 1000 Hz: parche RATE-B activo. Cambia de nivel con el mando: Stadia + dirección arriba / abajo (cada pulsación vibra). Este cambio vive en el firmware; la aplicación no puede cambiarlo por software.|500 / 1000 Hz: RATE-B patch active. Switch levels with Stadia + direction up / down.|500 / 1000 Hz : correctif RATE-B actif. Changez de niveau avec Stadia + direction haut / bas.|500 / 1000 Hz: RATE-B-Patch aktiv. Stufe mit Stadia + Richtung oben / unten wechseln.|500 / 1000 Hz：RATE-B 补丁生效。用 Stadia + 方向上/下 切换档位。
+Muy por debajo del nivel esperado o con pausas largas: usa otro puerto USB y evita concentradores.|Far below the expected level or with long pauses: use another USB port and avoid hubs.|Bien en dessous du niveau attendu ou avec de longues pauses : utilisez un autre port USB et évitez les concentrateurs.|Deutlich unter dem erwarteten Wert oder mit langen Pausen: anderen USB-Port nutzen und Hubs vermeiden.|明显低于预期或出现长停顿：换一个 USB 端口，避免使用集线器。
+MANTENIMIENTO|MAINTENANCE|MAINTENANCE|WARTUNG|维护
+Firmware y ajustes|Firmware and adjustments|Firmware et réglages|Firmware und Einstellungen|固件与调整
+El instalador de firmware acepta cualquier imagen .bin válida, incluidos los parches de frecuencia de informes. La zona muerta y la curva se ajustan en «Sticks y gatillos».|The firmware installer accepts any valid .bin image, including report-rate patches. Deadzone and curve are adjusted in "Sticks and triggers".|L'installateur de firmware accepte toute image .bin valide, y compris les correctifs de fréquence. La zone morte et la courbe se règlent dans « Sticks et gâchettes ».|Der Firmware-Installer akzeptiert jedes gültige .bin-Image, auch Berichtsraten-Patches. Totzone und Kurve werden unter „Sticks und Trigger" eingestellt.|固件安装器接受任何有效 .bin 镜像，包括回报率补丁。死区与曲线在「摇杆与扳机」中调整。
+Abrir instalador de firmware|Open firmware installer|Ouvrir l'installateur de firmware|Firmware-Installer öffnen|打开固件安装器
+Conecta el mando por USB para medir.|Connect the controller over USB to measure.|Connectez la manette en USB pour mesurer.|Verbinde den Controller per USB zum Messen.|请通过 USB 连接手柄以测量。
+Detener|Stop|Arrêter|Stoppen|停止
+Modifica cómo responde cada stick según la desviación: lineal, inicio suave o respuesta rápida.|Adjust how each stick responds to deflection: linear, soft start or fast response.|Ajuste la réponse de chaque stick selon la déviation : linéaire, départ doux ou réponse rapide.|Passe an, wie jeder Stick auf die Auslenkung reagiert: linear, sanfter Start oder schnelle Antwort.|调整每个摇杆按偏移量的响应方式：线性、软启动或快速响应。
+Créditos|Credits|Crédits|Danksagungen|鸣谢
+Créditos y agradecimientos|Credits and acknowledgements|Crédits et remerciements|Danksagungen und Anerkennungen|鸣谢与致意
+StadiaToolBox 基于并参考了以下开源项目与资料。感谢所有作者与贡献者。|StadiaToolBox builds on and refers to the following open-source projects and materials. Thanks to all authors and contributors.|StadiaToolBox s'appuie sur les projets et ressources open source suivants. Merci à tous les auteurs et contributeurs.|StadiaToolBox basiert auf den folgenden Open-Source-Projekten und Materialien. Danke an alle Autoren und Beitragenden.|StadiaToolBox 基于并参考了以下开源项目与资料。感谢所有作者与贡献者。
+本项目为社区非官方工具，与 Google 无关。|This is an unofficial community tool, not affiliated with Google.|Outil communautaire non officiel, sans affiliation avec Google.|Inoffizielles Community-Tool, nicht mit Google verbunden.|本项目为社区非官方工具，与 Google 无关。
+Minimizar a la bandeja|Minimize to tray|Réduire dans la zone de notification|In den Infobereich minimieren|最小化到托盘
+Minimizado a la bandeja|Minimized to tray|Réduit dans la zone de notification|In den Infobereich minimiert|已最小化到托盘
+Doble clic en el icono de la bandeja para restaurar la ventana.|Double-click the tray icon to restore the window.|Double-cliquez sur l'icône de la zone de notification pour restaurer la fenêtre.|Doppelklicken Sie auf das Symbol im Infobereich, um das Fenster wiederherzustellen.|双击托盘图标可恢复窗口。
