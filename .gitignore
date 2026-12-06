@@ -1,0 +1,15 @@
+# Build outputs
+.build/
+release/
+driver/out/
+*.obj
+*.pdb
+*.lib
+*.exp
+*.cat
+*.cer
+*.pfx
+*.log
+# Keep source assets
+!app/StadiaLink.ico
+!app/assets/*.tsv
