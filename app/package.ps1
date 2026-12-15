@@ -13,6 +13,7 @@ Copy-Item "$release\StadiaDevice.dll" $stage
 if(Test-Path "$release\firmware"){Copy-Item "$release\firmware" $stage -Recurse}
 Copy-Item "$root\driver\out\pkg\winstadia.dll","$root\driver\out\pkg\winstadia.inf" (Join-Path $stage 'driver/pkg')
 Copy-Item "$root\driver\install.ps1" (Join-Path $stage 'driver')
+if(Test-Path "$root\driver\sdp"){Copy-Item "$root\driver\sdp" (Join-Path $stage 'driver') -Recurse}
 Copy-Item "$root\LICENSE","$root\UPSTREAM-README.md","$PSScriptRoot\USO.md" $stage
 $driverIdentity=New-Object Text.StringBuilder
 Get-ChildItem (Join-Path $root 'driver') -File | Where-Object {$_.Extension -in '.c','.cpp','.h','.inf','.ps1'} | Sort-Object Name | ForEach-Object {

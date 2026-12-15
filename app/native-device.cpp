@@ -117,6 +117,103 @@ extern "C" __declspec(dllexport) HRESULT WINAPI StadiaReadBattery(UINT64 address
 extern "C" __declspec(dllexport) HRESULT WINAPI StadiaGetFirmwareVersion(int* version) {
     if(!version)return E_POINTER;try{return ReadUsbFirmwareVersion(version);}catch(...){*version=0;return E_FAIL;}
 }
+// ------------------------------------------------------------------ SDP / HAB eFuse
+static HRESULT FindSdpDevice(std::wstring& path) {
+    const GUID usbInterface={0xa5dcbf10,0x6530,0x11d2,{0x90,0x1f,0x00,0xc0,0x4f,0xb9,0x51,0xed}};
+    HDEVINFO list=SetupDiGetClassDevsW(&usbInterface,nullptr,nullptr,DIGCF_PRESENT|DIGCF_DEVICEINTERFACE);
+    if(list==INVALID_HANDLE_VALUE)return HRESULT_FROM_WIN32(GetLastError());
+    HRESULT result=HRESULT_FROM_WIN32(ERROR_NOT_FOUND);
+    for(DWORD i=0;;i++) {
+        SP_DEVICE_INTERFACE_DATA data={};data.cbSize=sizeof(data);
+        if(!SetupDiEnumDeviceInterfaces(list,nullptr,&usbInterface,i,&data))break;
+        DWORD size=0;SetupDiGetDeviceInterfaceDetailW(list,&data,nullptr,0,&size,nullptr);
+        if(!size||size>65536)continue;
+        std::vector<BYTE> buffer(size);
+        auto detail=reinterpret_cast<SP_DEVICE_INTERFACE_DETAIL_DATA_W*>(buffer.data());
+        detail->cbSize=sizeof(*detail);
+        if(!SetupDiGetDeviceInterfaceDetailW(list,&data,detail,size,nullptr,nullptr))continue;
+        std::wstring candidate(detail->DevicePath),lower(candidate);
+        std::transform(lower.begin(),lower.end(),lower.begin(),[](wchar_t c){return (wchar_t)towlower(c);});
+        if(lower.find(L"vid_1fc9&pid_0135")==std::wstring::npos)continue;
+        path=candidate;result=S_OK;break;
+    }
+    SetupDiDestroyDeviceInfoList(list);
+    return result;
+}
+
+static HRESULT ReadSdpProduct(HANDLE device,std::wstring& product) {
+    WINUSB_INTERFACE_HANDLE usb=nullptr;
+    if(!WinUsb_Initialize(device,&usb))return HRESULT_FROM_WIN32(GetLastError());
+    HRESULT result=HRESULT_FROM_WIN32(ERROR_NOT_FOUND);
+    ULONG timeout=1500;WinUsb_SetPipePolicy(usb,0,PIPE_TRANSFER_TIMEOUT,sizeof(timeout),&timeout);
+    BYTE lang[16]={};ULONG actual=0;
+    WINUSB_SETUP_PACKET setup={};
+    setup.RequestType=0x80;setup.Request=0x06;setup.Value=0x0300;setup.Index=0;setup.Length=sizeof(lang);
+    if(WinUsb_ControlTransfer(usb,setup,lang,sizeof(lang),&actual,nullptr) && actual>=4) {
+        WORD langId=(WORD)(lang[2]|(lang[3]<<8));
+        for(int index=2;index>=1;index--) {
+            BYTE buf[256]={};actual=0;
+            setup.Value=(USHORT)(0x0300|index);setup.Index=langId;setup.Length=sizeof(buf);
+            if(WinUsb_ControlTransfer(usb,setup,buf,sizeof(buf),&actual,nullptr) && actual>=2 && buf[1]==3) {
+                int chars=(int)((buf[0]-2)/2);if(chars<0)chars=0;if(chars>127)chars=127;
+                std::wstring text;
+                for(int j=0;j<chars;j++)text.push_back((wchar_t)(buf[2+j*2]|(buf[3+j*2]<<8)));
+                product=text;result=S_OK;break;
+            }
+        }
+    }
+    WinUsb_Free(usb);
+    return result;
+}
+
+// state: 0 = no SDP device, 1 = SDP device with WinUSB (ready), 2 = SDP device without WinUSB driver
+extern "C" __declspec(dllexport) HRESULT WINAPI StadiaSdpStatus(int* state,wchar_t* product,int productChars) {
+    if(!state)return E_POINTER;*state=0;if(product&&productChars>0)product[0]=0;
+    try {
+        std::wstring path;
+        HRESULT hr=FindSdpDevice(path);
+        if(FAILED(hr))return S_OK;
+        HANDLE device=CreateFileW(path.c_str(),GENERIC_READ|GENERIC_WRITE,FILE_SHARE_READ|FILE_SHARE_WRITE,nullptr,OPEN_EXISTING,FILE_FLAG_OVERLAPPED,nullptr);
+        if(device==INVALID_HANDLE_VALUE){*state=2;return S_OK;}
+        std::wstring name;
+        HRESULT read=ReadSdpProduct(device,name);
+        CloseHandle(device);
+        if(product&&productChars>0&&SUCCEEDED(read)){wcsncpy_s(product,(size_t)productChars,name.c_str(),_TRUNCATE);}
+        *state=SUCCEEDED(read)?1:2;
+        return S_OK;
+    } catch(...){return E_FAIL;}
+}
+
+// Sends the 2047-byte NXP SDP overrun payload via SET_REPORT control transfer (WinUSB).
+// The device resets itself after burning; a broken/pending transfer is a normal outcome.
+extern "C" __declspec(dllexport) HRESULT WINAPI StadiaSdpBurnFuse(const BYTE* payload,int length) {
+    if(!payload||length!=2047)return E_INVALIDARG;
+    try {
+        std::wstring path;
+        HRESULT hr=FindSdpDevice(path);
+        if(FAILED(hr))return hr;
+        HANDLE device=CreateFileW(path.c_str(),GENERIC_READ|GENERIC_WRITE,FILE_SHARE_READ|FILE_SHARE_WRITE,nullptr,OPEN_EXISTING,FILE_FLAG_OVERLAPPED,nullptr);
+        if(device==INVALID_HANDLE_VALUE)return HRESULT_FROM_WIN32(GetLastError());
+        HRESULT result=S_OK;
+        WINUSB_INTERFACE_HANDLE usb=nullptr;
+        if(!WinUsb_Initialize(device,&usb))result=HRESULT_FROM_WIN32(GetLastError());
+        else {
+            ULONG timeout=10000;WinUsb_SetPipePolicy(usb,0,PIPE_TRANSFER_TIMEOUT,sizeof(timeout),&timeout);
+            WINUSB_SETUP_PACKET setup={};
+            setup.RequestType=0x21;setup.Request=0x09;setup.Value=0x02FF;setup.Index=0;setup.Length=(USHORT)length;
+            ULONG actual=0;
+            if(!WinUsb_ControlTransfer(usb,setup,const_cast<PUCHAR>(payload),(ULONG)length,&actual,nullptr)) {
+                DWORD err=GetLastError();
+                if(!(err==ERROR_PIPE_NOT_CONNECTED||err==ERROR_IO_DEVICE||err==ERROR_GEN_FAILURE||err==ERROR_SEM_TIMEOUT||err==ERROR_OPERATION_ABORTED||err==ERROR_PIPE_BUSY))
+                    result=HRESULT_FROM_WIN32(err);
+            }
+            WinUsb_Free(usb);
+        }
+        CloseHandle(device);
+        return result;
+    } catch(...){return E_FAIL;}
+}
+
 #ifdef BATTERY_PROBE
 int wmain(int argc,wchar_t** argv){if(argc!=2)return 2;UINT64 address=_wcstoui64(argv[1],nullptr,16);int level=-1;HRESULT hr=ReadBattery(address,&level);printf("Battery HRESULT=0x%08lX level=%d\n",(unsigned long)hr,level);return SUCCEEDED(hr)?0:1;}
 #endif

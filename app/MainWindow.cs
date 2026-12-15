@@ -405,8 +405,50 @@ namespace StadiaStudio {
             firmware.Children.Add(Ui.T("El instalador de firmware acepta cualquier imagen .bin válida, incluidos los parches de frecuencia de informes. La zona muerta y la curva se ajustan en «Sticks y gatillos».",12,Ui.Muted));
             firmware.Children.Add(Ui.Gap(14));
             firmware.Children.Add(Ui.Button("Abrir instalador de firmware",()=>{FirmwareWindow dialog=new FirmwareWindow{Owner=this};dialog.ShowDialog();}));
-            content.Children.Add(Ui.Card(firmware));
+            content.Children.Add(Ui.Card(firmware));content.Children.Add(Ui.Gap(18));
+            StackPanel hab=Section("HAB","Desbloqueo HAB (eFuse FIELD_RETURN)","");
+            hab.Children.Add(Ui.T("Advertencia: escribir el eFuse FIELD_RETURN es irreversible. Desactiva para siempre la verificación de firma HAB del mando.",12,Ui.Coral));
+            hab.Children.Add(Ui.Gap(10));
+            TextBlock habStatus=Ui.T("",12,Ui.Muted);
+            hab.Children.Add(habStatus);
+            hab.Children.Add(Ui.Gap(14));
+            WrapPanel habActions=new WrapPanel();
+            Button habDriver=Ui.Button("Instalar driver USB (WinUSB)",()=>Run(HabUnlock.InstallDriver));
+            habDriver.Margin=new Thickness(0,0,10,10);habActions.Children.Add(habDriver);
+            Button habBurn=Ui.Button("Escribir eFuse FIELD_RETURN (irreversible)",()=>ConfirmBurnEfuse());
+            habBurn.Margin=new Thickness(0,0,0,10);habActions.Children.Add(habBurn);
+            hab.Children.Add(habActions);
+            hab.Children.Add(Ui.Gap(6));
+            hab.Children.Add(Ui.T("Requiere el mando en modo SDP (1FC9:0135) y el driver USB WinUSB.",11,Ui.Muted));
+            content.Children.Add(Ui.Card(hab));
+            RefreshHabStatus(habStatus,habDriver,habBurn);
+            DispatcherTimer habTimer=new DispatcherTimer{Interval=TimeSpan.FromSeconds(1.5)};
+            habTimer.Tick+=(s,e)=>{if(closed||route!="Diagnóstico"){habTimer.Stop();return;}RefreshHabStatus(habStatus,habDriver,habBurn);};
+            habTimer.Start();
             page.Children.Add(new ScrollViewer{Content=content});
+        }
+        void RefreshHabStatus(TextBlock status,Button driver,Button burn) {
+            string product;int state=HabUnlock.Status(out product);
+            if(state==HabUnlock.StateAbsent){I18n.SetText(status,"No se detecta el mando en modo SDP (1FC9:0135).");driver.IsEnabled=false;burn.IsEnabled=false;}
+            else if(state==HabUnlock.StateNeedDriver){I18n.SetText(status,"Mando SDP detectado, pero falta el driver USB (WinUSB).");driver.IsEnabled=true;burn.IsEnabled=false;}
+            else {bool fr=product!=null&&product.IndexOf("FR Blank",StringComparison.OrdinalIgnoreCase)>=0;I18n.SetText(status,"SDP · "+product+(fr?" · HAB ya desbloqueado (FR Blank).":" · listo para escribir el eFuse."));driver.IsEnabled=true;burn.IsEnabled=!fr;}
+        }
+        void ConfirmBurnEfuse() {
+            Window dialog=new Window{Title=I18n.T("Escribir eFuse FIELD_RETURN"),Owner=this,Width=560,Height=360,ResizeMode=ResizeMode.NoResize,WindowStartupLocation=WindowStartupLocation.CenterOwner,Background=Ui.Background,Foreground=Ui.Text};
+            StackPanel body=new StackPanel{Margin=new Thickness(24)};
+            body.Children.Add(Ui.T("Advertencia: esta acción es irreversible. Escribe el eFuse FIELD_RETURN y desactiva permanentemente la verificación de firma HAB.",13,Ui.Coral,true));
+            body.Children.Add(Ui.Gap(12));
+            body.Children.Add(Ui.T("Para confirmar, escribe REOPEN en el campo y pulsa el botón.",12,Ui.Muted));
+            body.Children.Add(Ui.Gap(12));
+            TextBox input=new TextBox{MaxLength=16};
+            body.Children.Add(input);
+            body.Children.Add(Ui.Gap(14));
+            TextBlock hint=Ui.T("",12,Ui.Coral);
+            body.Children.Add(hint);
+            body.Children.Add(Ui.Gap(14));
+            body.Children.Add(Ui.Button("Escribir eFuse",()=>{if(input.Text.Trim()!="REOPEN"){I18n.SetText(hint,"Escribe REOPEN para confirmar.");return;}dialog.DialogResult=true;},true));
+            dialog.Content=body;Ui.Styles(dialog.Resources);
+            if(dialog.ShowDialog()==true)Run(HabUnlock.BurnFuseAsync);
         }
         void RunRateProbe(TextBlock rateText,TextBlock detail,Button start,Button stop) {
             Controller device=pad;
